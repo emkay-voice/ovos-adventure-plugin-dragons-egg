@@ -1,0 +1,249 @@
+{
+ "title": "Arrautza herensugearen leizean",
+ "names": [
+  "arrautza herensugearen leizean",
+  "herensugearen arrautza",
+  "herensuge arrautza",
+  "herensugearen abentura"
+ ],
+ "about": "Herensuge bakarti batek munduko ahots guztiak arrautza batean itxi ditu. Aurkitu hiru giltzak, lasaitu herensugea eta eraman ahotsak etxera.",
+ "intro": [
+  "Zure herrian esnatzen zara, eta zerbait gaizki dago. Inork ez du abesten. Inork ez du barre egiten. Jendea hitz egiten saiatzen denean, xuxurla bat besterik ez da ateratzen.",
+  "Kontakizun zaharrek diote mendian ahotsak biltzen dituen herensuge bat bizi dela – eta arrautza batean gordetzen dituela. Norbaitek haien bila joan behar du."
+ ],
+ "win": [
+  "Arrautzarekin mendian behera jaisten zara, basoa zeharkatzen duzu eta etxera iristen zara, herrira. Zure eskuetan zabaltzen da – eta ahots guztiak hegan ateratzen dira, abesten.",
+  "Jendeak barre egiten du, oihu egiten du eta abesten du, bakoitzak bere hizkuntzan. Mendi gainean herensuge batek ere kantari egiten du. Lortu duzu!"
+ ],
+ "room.village.name": "herria",
+ "room.village.names": [
+  "herria",
+  "herrira",
+  "herriko plaza"
+ ],
+ "room.village.description": "Zure herria. Etxeak atseginak dira eta tximiniek kea botatzen dute – baina isiltasun gehiegi dago. Jendeak xuxurlatu besterik ez du egiten.",
+ "room.workshop.name": "tailerra",
+ "room.workshop.names": [
+  "tailerra",
+  "tailerrera",
+  "asmatzailearen tailerra"
+ ],
+ "room.workshop.description": "Asmatzailearen tailerra, engranajez, malgukiz eta erdi muntatutako gauzez betea.",
+ "room.forest.name": "basoa",
+ "room.forest.names": [
+  "basoa",
+  "basora",
+  "baso zaharra"
+ ],
+ "room.forest.description": "Baso zaharra. Zuhaitzak hain dira altuak, ezen haien adaburuak lainoan desagertzen baitira.",
+ "room.lake.name": "aintzira",
+ "room.lake.names": [
+  "aintzira",
+  "aintzirara",
+  "ertza"
+ ],
+ "room.lake.description": "Aintzira lasai eta zilarrezko bat. Ihiak xuxurlaka ari dira ertzean.",
+ "room.mountain.name": "mendia",
+ "room.mountain.names": [
+  "mendia",
+  "mendira",
+  "mendi magala"
+ ],
+ "room.mountain.description": "Mendi magala. Harkaitzeko arrakala batetik kea ateratzen da, eta barru-barruan zerbait handik arnasa hartzen du.",
+ "room.lair.name": "herensugearen leizea",
+ "room.lair.names": [
+  "herensugearen leizea",
+  "leizea",
+  "leizera",
+  "kobazuloa",
+  "kobazulora"
+ ],
+ "room.lair.description": "Herensugearen leizea: urrez eta galdutako gauzez distiratzen duen haitzulo erraldoia.",
+ "room.home.name": "etxea",
+ "room.home.names": [
+  "etxea",
+  "etxera"
+ ],
+ "room.home.description": "Etxea.",
+ "item.lantern.name": "farola",
+ "item.lantern.names": [
+  "farola",
+  "linterna",
+  "argiontzia"
+ ],
+ "item.lantern.description": "Letoizko farol zahar bat. Argi epel eta lasai batekin erretzen da.",
+ "item.lantern.here": "Putzuaren ondoan farol bat dago zintzilik.",
+ "item.baker.name": "okina",
+ "item.baker.names": [
+  "okina",
+  "okinari",
+  "okindegia"
+ ],
+ "item.baker.description": "Okina, irina sudurrean duela. Egun on esaten saiatzen da, baina xuxurla bat besterik ez zaio ateratzen.",
+ "item.baker.here": "Okina bere okindegiko atarian dago.",
+ "item.bread.name": "ogia",
+ "item.bread.names": [
+  "ogia",
+  "ogi borobila"
+ ],
+ "item.bread.description": "Ogi borobil eta bero bat, oraindik labe usaina duena.",
+ "item.bread.here": "Leihoan ogi bero bat dago.",
+ "item.toolbox.name": "tresna kutxa",
+ "item.toolbox.names": [
+  "tresna kutxa",
+  "kutxa"
+ ],
+ "item.toolbox.description": "Asmatzailearen tresna kutxa, tiradera txikiz betea.",
+ "item.toolbox.here": "Egurrezko tresna kutxa handi bat zabalik dago lurrean.",
+ "item.glasskey.name": "beirazko giltza",
+ "item.glasskey.names": [
+  "beirazko giltza",
+  "giltza irekia"
+ ],
+ "item.glasskey.description": "Beira gardenezko giltza bat. Pieza guztiak ikus ditzakezu – nola dagoen egina eta nola dabilen. IREKIA hitza dauka grabatuta.",
+ "item.glasskey.here": "Beirazko giltza bat dago lurrean.",
+ "item.musicbox.name": "musika kutxa",
+ "item.musicbox.names": [
+  "musika kutxa",
+  "musika kutxatxoa"
+ ],
+ "item.musicbox.description": "Musika kutxa txiki bat. Soka ematen diozunean, sehaska kanta motel eta logura bat jotzen du.",
+ "item.musicbox.here": "Lan mahaiaren gainean musika kutxa bat dago.",
+ "item.oak.name": "haritz zaharra",
+ "item.oak.names": [
+  "haritz zaharra",
+  "haritza",
+  "zuhaitza"
+ ],
+ "item.oak.description": "Haritz zahar erraldoi bat, enborrean zulo bat duena. Barruan ilun dago – inork ez luke inoiz ikusiko zer dagoen ezkutatuta.",
+ "item.oak.here": "Basoaren erdian haritz zahar erraldoi bat dago.",
+ "item.shadowkey.name": "itzal giltza",
+ "item.shadowkey.names": [
+  "itzal giltza",
+  "giltza pribatua"
+ ],
+ "item.shadowkey.description": "Itzal bat bezain iluna den giltza. Inork ez zuen ikusi non zegoen, eta inork ez daki zuk duzula. PRIBATUA hitza dauka grabatuta.",
+ "item.shadowkey.here": "Sustraien artean giltza ilun bat dago.",
+ "item.heron.name": "lertxuna",
+ "item.heron.names": [
+  "lertxuna",
+  "lertxunari",
+  "txoria",
+  "txoriari"
+ ],
+ "item.heron.description": "Lertxun gris eta luze bat, oso gose dagoela dirudi. Hankatik zerbait distiratsua zintzilik du.",
+ "item.heron.here": "Lertxun gris bat hanka batean dago ur gutxiko lekuan.",
+ "item.featherkey.name": "luma giltza",
+ "item.featherkey.names": [
+  "luma giltza",
+  "giltza librea"
+ ],
+ "item.featherkey.description": "Luma bat bezain arina den giltza. Nahi duen lekura hegan egiten du. LIBREA hitza dauka grabatuta.",
+ "item.featherkey.here": "Belarrean giltza arin bat dago.",
+ "item.door.name": "herensugearen atea",
+ "item.door.names": [
+  "herensugearen atea",
+  "atea",
+  "ateari",
+  "harrizko atea",
+  "sarrailak"
+ ],
+ "item.door.description": "Harrizko ate handi bat hiru sarrailarekin: bat beirazkoa, bat luma itxurakoa eta bat itzala bezain beltza.",
+ "item.door.here": "Harkaitzean harrizko ate handi bat dago.",
+ "item.dragon.name": "herensugea",
+ "item.dragon.names": [
+  "herensugea",
+  "herensugeari"
+ ],
+ "item.dragon.description": "Herensugea: erraldoia, gorria eta zaharra, kobrezko txanponak bezalako ezkatekin. Begi batek zaintzen zaitu.",
+ "item.dragon.here": "Herensuge gorri erraldoi bat urrezko habia baten inguruan kiribilduta dago.",
+ "item.egg.name": "arrautza",
+ "item.egg.names": [
+  "arrautza",
+  "ahotsen arrautza",
+  "herensugearen arrautza"
+ ],
+ "item.egg.description": "Arrautza beltz bat, soinu-uhin gorri batek zeharkatua, lau letrarekin: O, V, O, S. Barruan, oso isil, milaka ahots entzuten dira.",
+ "item.egg.here": "Habiaren erdian arrautza beltz handi bat dago.",
+ "exit.village.workshop.names": [
+  "plazaz bestaldera"
+ ],
+ "exit.village.workshop.here": "Plazaren beste aldean asmatzailearen tailerra dago.",
+ "exit.village.forest.names": [
+  "bidezidorra"
+ ],
+ "exit.village.forest.here": "Bidezidor bat basoan sartzen da.",
+ "exit.workshop.village.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.workshop.village.here": "Ateak kanpora eramaten zaitu berriro, herrira.",
+ "exit.forest.village.names": [
+  "atzera"
+ ],
+ "exit.forest.village.here": "Bidezidorra herrira itzultzen da.",
+ "exit.forest.lake.names": [
+  "urera"
+ ],
+ "exit.forest.lake.here": "Zuhaitzen artean aintzira bat distiratzen ari da.",
+ "exit.forest.mountain.names": [
+  "gora"
+ ],
+ "exit.forest.mountain.here": "Bidezidor aldapatsu bat mendian gora doa.",
+ "exit.lake.forest.names": [
+  "atzera"
+ ],
+ "exit.lake.forest.here": "Bidezidorra basora itzultzen da.",
+ "exit.mountain.forest.names": [
+  "atzera",
+  "behera"
+ ],
+ "exit.mountain.forest.here": "Bidezidorra basora jaisten da berriro.",
+ "exit.mountain.lair.names": [
+  "barrura"
+ ],
+ "exit.mountain.lair.here": "Harrizko atearen atzean herensugearen leizea dago.",
+ "exit.lair.mountain.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.lair.mountain.here": "Mendi magalera itzultzeko bidea.",
+ "exit.lair.home.names": [
+  "etxera"
+ ],
+ "exit.lair.home.here": "Etxerako bide luzea, herrira.",
+ "say.forest_dark": "Basoa ilun-ilun dago. Argirik gabe ez zara hara sartuko.",
+ "say.door_locked": "Harrizko atea ez da mugitzen. Bere hiru sarrailak hiru giltzaren zain daude.",
+ "say.need_egg": "Arrautzarik gabe ez! Herri osoa bere ahotsen zain dago.",
+ "say.dragon_glare": "Arrautzari heltzeko eskua luzatzen duzunean, herensugearen begiak gorri egiten du dir-dir. Orro sakon batek leizea betetzen du. Eskua atzera eramaten duzu.",
+ "say.baker_bread": "Okinak ezin du hitz egin, baina irribarre egiten du eta leihoko ogi beroa seinalatzen du. \"Hartu,\" xuxurlatzen du.",
+ "say.toolbox_look": "Tresna kutxaren tiraderak banan-banan irekitzen dituzu. Azkenengoan beirazko giltza bat dago!",
+ "say.oak_look": "Eskua haritzaren zulo ilunean sartzen duzu. Zure hatzak zerbait hotzaren inguruan ixten dira – giltza bat, itzal bat bezain iluna.",
+ "say.heron_bread": "Ogia eskaintzen diozu. Lertxunak irentsi egiten du, hanka astintzen du – eta giltza txiki arin bat belarrera erortzen da.",
+ "say.lock_glass": "Beirazko giltzak klik argi txiki batekin egiten du bira. Sarraila bat irekita.",
+ "say.lock_feather": "Luma giltza bere sarrailaraino hegan doa eta berak bakarrik egiten du bira. Beste sarraila bat irekita.",
+ "say.lock_shadow": "Itzal giltza hotsik egin gabe sartzen da sarraila beltzean. Beste sarraila bat irekita.",
+ "say.dragon_calm": "Musika kutxari soka ematen diozu. Sehaska kantak leizea betetzen du. Herensugearen begiak gorri distiratzen du, gero leunago. \"Mila urte dira inork ez didala abestu,\" dio burrunbaka. \"Ahotsak hartu nituen, hemen goian oso bakarrik nengoelako. Eraman itzazu. Baina itzuli noizean behin abestera.\"",
+ "say.dragon_egg": "\"Zoaz,\" dio herensugeak burrunbaka, begia piztuta. \"Ahotsak ez dira gordetzeko. Libre izan behar dute.\"",
+ "say.dragon_mountain": "Mendiaren barrenetik ahots bat entzuten da burrunbaka, eta argi gorri bat dar-dar ari da ilunpetan: \"Nor dago hor? Nor ari da ezkutuka nire mendira igotzen?\"",
+ "say.dragon_lair": "Begi gorri bat irekitzen da ilunpean. \"Bisitariak,\" dio herensugeak. \"Inor ez da inoiz etortzen. Denak ihes egiten dute.\"",
+ "say.dragon_look": "\"Bai, begira iezadazu,\" dio herensugeak. \"Denek egiten dute, ihesi joan aurretik.\"",
+ "say.dragon_1": "\"Nireak,\" dio herensugeak. \"Ahots guztiak nireak dira. Dudan konpainia bakarra dira.\"",
+ "say.dragon_2": "Herensugearen begiak gorri distiratzen du. \"Zure bihotza entzuten dut. Oso ozen ari da taupaka.\"",
+ "say.dragon_3": "\"Nire arrautza lapurtzera etorri zara?\" dio herensugeak. \"Denek nahi dute nire arrautza.\"",
+ "say.dragon_4": "Herensugeak hasperen egiten du, eta ke hodei bat lurrean zehar doa. \"Hau isiltasuna. Beti dago isiltasun handia.\"",
+ "say.hint_dark": "Basoa ilun dago.",
+ "say.hint_lantern": "Herriko putzuaren ondoan farol bat dago.",
+ "say.hint_keys": "Herensugearen ateak hiru giltza behar ditu.",
+ "say.hint_glass": "Begiratu asmatzailearen tresna kutxa.",
+ "say.hint_shadow": "Begiratu basoko haritz zaharra.",
+ "say.hint_feather": "Aintzirako lertxunak zerbait du hankan.",
+ "say.hint_baker": "Begiratu okina.",
+ "say.hint_heron": "Aintziran, esan: erabili ogia lertxunari.",
+ "say.hint_door": "Mendian, erabili giltza bakoitza ateari.",
+ "say.hint_dragon": "Herensugea lasaitu behar da.",
+ "say.hint_musicbox": "Tailerrean musika kutxa bat dago.",
+ "say.hint_lullaby": "Leizean, esan: erabili musika kutxa herensugeari.",
+ "say.hint_egg": "Hartu arrautza.",
+ "say.hint_go": "Joan etxera!"
+}

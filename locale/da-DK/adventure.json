@@ -1,0 +1,250 @@
+{
+ "title": "Ægget i dragens hule",
+ "names": [
+  "ægget i dragens hule",
+  "dragens æg",
+  "drageægget",
+  "drageeventyret"
+ ],
+ "about": "En ensom drage har lukket alle verdens stemmer inde i et æg. Find de tre nøgler, fald dragen til ro og bring stemmerne hjem.",
+ "intro": [
+  "Du vågner i din landsby, og der er noget galt. Ingen synger. Ingen griner. Når folk prøver at tale, kommer der kun en hvisken ud.",
+  "De gamle historier siger, at der bor en drage i bjerget, som samler på stemmer – og gemmer dem i et æg. Nogen må gå op og hente dem tilbage."
+ ],
+ "win": [
+  "Du bærer ægget ned ad bjerget, gennem skoven og hjem til landsbyen. Det revner i dine hænder – og ud flyver alle stemmerne og synger.",
+  "Folk griner, råber og synger, hver på sit eget sprog. Højt oppe på bjerget nynner en drage med. Du klarede det!"
+ ],
+ "room.village.name": "landsbyen",
+ "room.village.names": [
+  "landsbyen",
+  "torvet"
+ ],
+ "room.village.description": "Din landsby. Husene er hyggelige, og skorstenene ryger – men her er alt for stille. Folk hvisker kun.",
+ "room.workshop.name": "værkstedet",
+ "room.workshop.names": [
+  "værkstedet",
+  "smedens værksted",
+  "opfinderens værksted"
+ ],
+ "room.workshop.description": "Opfinderens værksted, fuldt af tandhjul, fjedre og ting, der er halvt samlet.",
+ "room.forest.name": "skoven",
+ "room.forest.names": [
+  "skoven",
+  "den gamle skov"
+ ],
+ "room.forest.description": "Den gamle skov. Træerne er så høje, at toppene forsvinder i tågen.",
+ "room.lake.name": "søen",
+ "room.lake.names": [
+  "søen",
+  "bredden"
+ ],
+ "room.lake.description": "En stille, sølvblank sø. Sivene rasler ved vandkanten.",
+ "room.mountain.name": "bjerget",
+ "room.mountain.names": [
+  "bjerget",
+  "bjergsiden"
+ ],
+ "room.mountain.description": "Bjergsiden. Røg driver ud af en sprække i klippen, og et sted dybt derinde trækker noget stort vejret.",
+ "room.lair.name": "dragens hule",
+ "room.lair.names": [
+  "dragens hule",
+  "hulen",
+  "drage hulen"
+ ],
+ "room.lair.description": "Dragens hule: en kæmpe grotte, der glitrer af guld og bortkomne ting.",
+ "room.home.name": "hjem",
+ "room.home.names": [
+  "hjem",
+  "vejen hjem"
+ ],
+ "room.home.description": "Hjem.",
+ "item.lantern.name": "lygten",
+ "item.lantern.names": [
+  "lygten",
+  "lanternen",
+  "lampen"
+ ],
+ "item.lantern.description": "En gammel messinglygte. Den brænder med et varmt, roligt lys.",
+ "item.lantern.here": "En lygte hænger ved brønden.",
+ "item.baker.name": "bageren",
+ "item.baker.names": [
+  "bageren",
+  "bagerbutikken",
+  "bageriet"
+ ],
+ "item.baker.description": "Bageren med mel på næsen. Hun prøver at sige godmorgen, men der kommer kun en hvisken ud.",
+ "item.baker.here": "Bageren står i døren til sit bageri.",
+ "item.bread.name": "brødet",
+ "item.bread.names": [
+  "brødet",
+  "brød",
+  "limpen"
+ ],
+ "item.bread.description": "Et rundt, lunt brød, der stadig dufter af ovnen.",
+ "item.bread.here": "Et lunt brød ligger i vindueskarmen.",
+ "item.toolbox.name": "værktøjskassen",
+ "item.toolbox.names": [
+  "værktøjskassen",
+  "kassen"
+ ],
+ "item.toolbox.description": "Opfinderens værktøjskasse, fuld af små skuffer.",
+ "item.toolbox.here": "En stor værktøjskasse af træ står åben på gulvet.",
+ "item.glasskey.name": "glasnøglen",
+ "item.glasskey.names": [
+  "glasnøglen",
+  "den åbne nøgle"
+ ],
+ "item.glasskey.description": "En nøgle af klart glas. Du kan se hver eneste del af den – hvordan den er lavet, og hvordan den virker. Der er indgraveret ÅBEN i den.",
+ "item.glasskey.here": "En glasnøgle ligger på gulvet.",
+ "item.musicbox.name": "spilledåsen",
+ "item.musicbox.names": [
+  "spilledåsen",
+  "spilleboksen",
+  "musikdåsen"
+ ],
+ "item.musicbox.description": "En lille spilledåse. Når du trækker den op, spiller den en langsom, søvnig vuggevise.",
+ "item.musicbox.here": "En spilledåse står på arbejdsbordet.",
+ "item.oak.name": "det gamle egetræ",
+ "item.oak.names": [
+  "det gamle egetræ",
+  "egetræet",
+  "egen",
+  "træet"
+ ],
+ "item.oak.description": "Et kæmpe gammelt egetræ med et hul i stammen. Der er mørkt derinde – ingen ville nogensinde se, hvad der er gemt der.",
+ "item.oak.here": "Et kæmpe gammelt egetræ står midt i skoven.",
+ "item.shadowkey.name": "skyggenøglen",
+ "item.shadowkey.names": [
+  "skyggenøglen",
+  "den private nøgle"
+ ],
+ "item.shadowkey.description": "En nøgle så mørk som en skygge. Ingen så, hvor den lå, og ingen ved, at du har den. Der er indgraveret PRIVAT i den.",
+ "item.shadowkey.here": "En mørk nøgle ligger mellem rødderne.",
+ "item.heron.name": "hejren",
+ "item.heron.names": [
+  "hejren",
+  "fuglen"
+ ],
+ "item.heron.description": "En høj, grå hejre, meget sulten at se på. Noget skinnende hænger fra dens ben.",
+ "item.heron.here": "En grå hejre står på ét ben på det lave vand.",
+ "item.featherkey.name": "fjernøglen",
+ "item.featherkey.names": [
+  "fjernøglen",
+  "fjer nøglen",
+  "den frie nøgle"
+ ],
+ "item.featherkey.description": "En nøgle så let som en fjer. Den flyver, hvorhen den vil. Der er indgraveret FRI i den.",
+ "item.featherkey.here": "En let nøgle ligger i græsset.",
+ "item.door.name": "dragens dør",
+ "item.door.names": [
+  "dragens dør",
+  "døren",
+  "stendøren",
+  "låsene"
+ ],
+ "item.door.description": "En stor stendør med tre nøglehuller: et af glas, et formet som en fjer og et sort som en skygge.",
+ "item.door.here": "En stor stendør sidder i klippen.",
+ "item.dragon.name": "dragen",
+ "item.dragon.names": [
+  "dragen"
+ ],
+ "item.dragon.description": "Dragen: kæmpestor, rød og gammel, med skæl som kobbermønter. Det ene øje holder øje med dig.",
+ "item.dragon.here": "En kæmpe rød drage ligger rullet sammen om en rede af guld.",
+ "item.egg.name": "ægget",
+ "item.egg.names": [
+  "ægget",
+  "stemmeægget",
+  "dragens æg"
+ ],
+ "item.egg.description": "Et sort æg med en rød lydbølge henover og fire bogstaver: O, V, O, S. Inde i det kan du svagt høre tusindvis af stemmer.",
+ "item.egg.here": "Midt i reden ligger et stort sort æg.",
+ "exit.village.workshop.names": [
+  "værkstedet"
+ ],
+ "exit.village.workshop.here": "På den anden side af torvet ligger opfinderens værksted.",
+ "exit.village.forest.names": [
+  "skoven",
+  "stien"
+ ],
+ "exit.village.forest.here": "En sti fører ind i skoven.",
+ "exit.workshop.village.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.workshop.village.here": "Døren fører tilbage ud til landsbyen.",
+ "exit.forest.village.names": [
+  "tilbage",
+  "landsbyen"
+ ],
+ "exit.forest.village.here": "Stien fører tilbage til landsbyen.",
+ "exit.forest.lake.names": [
+  "søen"
+ ],
+ "exit.forest.lake.here": "Mellem træerne glitrer en sø.",
+ "exit.forest.mountain.names": [
+  "bjerget",
+  "op"
+ ],
+ "exit.forest.mountain.here": "En stejl sti klatrer op ad bjerget.",
+ "exit.lake.forest.names": [
+  "tilbage",
+  "skoven"
+ ],
+ "exit.lake.forest.here": "Stien fører tilbage ind i skoven.",
+ "exit.mountain.forest.names": [
+  "tilbage",
+  "ned",
+  "skoven"
+ ],
+ "exit.mountain.forest.here": "Stien fører tilbage ned i skoven.",
+ "exit.mountain.lair.names": [
+  "hulen",
+  "ind"
+ ],
+ "exit.mountain.lair.here": "Bag stendøren ligger dragens hule.",
+ "exit.lair.mountain.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.lair.mountain.here": "Vejen tilbage ud til bjergsiden.",
+ "exit.lair.home.names": [
+  "hjem",
+  "vejen hjem"
+ ],
+ "exit.lair.home.here": "Den lange vej hjem til landsbyen.",
+ "say.forest_dark": "Skoven er bælgmørk. Du går ikke derind uden lys.",
+ "say.door_locked": "Stendøren rokker sig ikke. Dens tre nøglehuller venter på tre nøgler.",
+ "say.need_egg": "Ikke uden ægget! Hele landsbyen venter på sine stemmer.",
+ "say.dragon_glare": "Da du rækker ud efter ægget, lyser dragens øje rødt. En dyb knurren fylder hulen. Du trækker hånden til dig.",
+ "say.baker_bread": "Bageren kan ikke tale, men hun smiler og peger på et lunt brød i vindueskarmen. \"Tag det,\" hvisker hun.",
+ "say.toolbox_look": "Du åbner værktøjskassens skuffer én efter én. I den allersidste ligger en nøgle af glas!",
+ "say.oak_look": "Du stikker hånden ind i egetræets mørke hul. Dine fingre griber om noget koldt – en nøgle, mørk som en skygge.",
+ "say.heron_bread": "Du rækker brødet frem. Hejren sluger det, ryster benet – og en let lille nøgle falder ned i græsset.",
+ "say.lock_glass": "Glasnøglen drejer med et klart lille klik. Én lås åben.",
+ "say.lock_feather": "Fjernøglen flagrer ind i sit nøglehul og drejer af sig selv. Endnu en lås åben.",
+ "say.lock_shadow": "Skyggenøglen glider lydløst ind i det mørke nøglehul. Endnu en lås åben.",
+ "say.dragon_calm": "Du trækker spilledåsen op. Vuggevisen fylder hulen. Dragens øje gløder rødt, så blødere. \"Ingen har sunget for mig i tusind år,\" brummer den. \"Jeg tog stemmerne, fordi her var så ensomt. Tag dem. Men kom tilbage og syng en gang imellem.\"",
+ "say.dragon_egg": "\"Gå bare,\" brummer dragen med glødende øje. \"Stemmer er ikke til at gemme på. De skal være fri.\"",
+ "say.dragon_mountain": "Dybt inde fra bjerget brummer en stemme, og et rødt lys blafrer i mørket: \"Hvem der? Hvem er det, der lister op ad mit bjerg?\"",
+ "say.dragon_lair": "Et rødt øje åbner sig i mørket. \"Gæster,\" brummer dragen. \"Ingen kommer på besøg. Alle løber.\"",
+ "say.dragon_look": "\"Ja, kig bare på mig,\" brummer dragen. \"Det gør alle, lige før de løber deres vej.\"",
+ "say.dragon_1": "\"Mine,\" brummer dragen. \"Alle stemmerne er mine. De er det eneste selskab, jeg har.\"",
+ "say.dragon_2": "Dragens øje gløder rødt. \"Jeg kan høre dit hjerte. Det slår meget højt.\"",
+ "say.dragon_3": "\"Er du kommet for at stjæle mit æg?\" brummer dragen. \"Alle vil have mit æg.\"",
+ "say.dragon_4": "Dragen sukker, og en sky af røg ruller hen over gulvet. \"Så stille. Her er altid så stille.\"",
+ "say.hint_dark": "Skoven er mørk.",
+ "say.hint_lantern": "Der hænger en lygte ved brønden i landsbyen.",
+ "say.hint_keys": "Dragens dør skal bruge tre nøgler.",
+ "say.hint_glass": "Kig i opfinderens værktøjskasse.",
+ "say.hint_shadow": "Kig på det gamle egetræ i skoven.",
+ "say.hint_feather": "Hejren ved søen har noget på benet.",
+ "say.hint_baker": "Kig på bageren.",
+ "say.hint_heron": "Ved søen, sig: brug brødet på hejren.",
+ "say.hint_door": "På bjerget, brug hver nøgle på døren.",
+ "say.hint_dragon": "Dragen skal falde til ro.",
+ "say.hint_musicbox": "Der står en spilledåse i værkstedet.",
+ "say.hint_lullaby": "I hulen, sig: brug spilledåsen på dragen.",
+ "say.hint_egg": "Tag ægget.",
+ "say.hint_go": "Gå hjem!"
+}

@@ -1,0 +1,293 @@
+{
+ "title": "Das Ei in der Drachenhöhle",
+ "names": [
+  "das ei in der drachenhöhle",
+  "das drachenei",
+  "drachenei",
+  "das drachenabenteuer"
+ ],
+ "about": "Ein einsamer Drache hat alle Stimmen der Welt in einem Ei eingesperrt. Finde die drei Schlüssel, beruhige den Drachen und bring die Stimmen nach Hause.",
+ "intro": [
+  "Du wachst in deinem Dorf auf, und etwas stimmt nicht. Niemand singt. Niemand lacht. Wenn die Leute sprechen wollen, kommt nur ein Flüstern heraus.",
+  "Die alten Geschichten erzählen von einem Drachen im Berg, der Stimmen sammelt – und sie in einem Ei aufbewahrt. Jemand muss hinauf und sie zurückholen."
+ ],
+ "win": [
+  "Du trägst das Ei den Berg hinunter, durch den Wald und nach Hause ins Dorf. In deinen Händen bricht es auf – und alle Stimmen fliegen singend heraus.",
+  "Die Leute lachen, rufen und singen, jeder in seiner eigenen Sprache. Hoch oben auf dem Berg summt ein Drache mit. Geschafft!"
+ ],
+ "room.village.name": "das Dorf",
+ "room.village.names": [
+  "dorf",
+  "das dorf",
+  "dorfplatz",
+  "den dorfplatz"
+ ],
+ "room.village.description": "Dein Dorf. Die Häuser sind gemütlich und die Schornsteine rauchen – aber es ist viel zu still. Die Leute flüstern nur.",
+ "room.workshop.name": "die Werkstatt",
+ "room.workshop.names": [
+  "werkstatt",
+  "die werkstatt",
+  "erfinderwerkstatt"
+ ],
+ "room.workshop.description": "Die Werkstatt der Erfinderin, voller Zahnräder, Federn und halb zusammengebauter Dinge.",
+ "room.forest.name": "der Wald",
+ "room.forest.names": [
+  "wald",
+  "den wald",
+  "der wald",
+  "alten wald"
+ ],
+ "room.forest.description": "Der alte Wald. Die Bäume sind so hoch, dass ihre Kronen im Nebel verschwinden.",
+ "room.lake.name": "der See",
+ "room.lake.names": [
+  "see",
+  "den see",
+  "der see",
+  "ufer",
+  "das ufer"
+ ],
+ "room.lake.description": "Ein stiller, silberner See. Am Ufer rascheln die Schilfhalme.",
+ "room.mountain.name": "der Berg",
+ "room.mountain.names": [
+  "berg",
+  "den berg",
+  "der berg",
+  "berghang",
+  "den berghang"
+ ],
+ "room.mountain.description": "Der Berghang. Aus einem Felsspalt quillt Rauch, und irgendwo tief drinnen atmet etwas Großes.",
+ "room.lair.name": "die Drachenhöhle",
+ "room.lair.names": [
+  "drachenhöhle",
+  "die drachenhöhle",
+  "höhle",
+  "die höhle"
+ ],
+ "room.lair.description": "Die Drachenhöhle: eine riesige Grotte, die von Gold und verlorenen Dingen glitzert.",
+ "room.home.name": "zu Hause",
+ "room.home.names": [
+  "zu hause",
+  "nach hause",
+  "heim"
+ ],
+ "room.home.description": "Zu Hause.",
+ "item.lantern.name": "die Laterne",
+ "item.lantern.names": [
+  "laterne",
+  "die laterne",
+  "lampe",
+  "die lampe"
+ ],
+ "item.lantern.description": "Eine alte Messinglaterne. Sie brennt mit einem warmen, ruhigen Licht.",
+ "item.lantern.here": "Am Brunnen hängt eine Laterne.",
+ "item.baker.name": "die Bäckerin",
+ "item.baker.names": [
+  "bäckerin",
+  "die bäckerin",
+  "bäckerei",
+  "die bäckerei"
+ ],
+ "item.baker.description": "Die Bäckerin, mit Mehl auf der Nase. Sie versucht guten Morgen zu sagen, aber es kommt nur ein Flüstern heraus.",
+ "item.baker.here": "Die Bäckerin steht in der Tür ihrer Bäckerei.",
+ "item.bread.name": "das Brot",
+ "item.bread.names": [
+  "brot",
+  "das brot",
+  "dem brot",
+  "laib",
+  "den laib"
+ ],
+ "item.bread.description": "Ein rundes, warmes Brot, das noch nach Ofen duftet.",
+ "item.bread.here": "Auf dem Fensterbrett liegt ein warmes Brot.",
+ "item.toolbox.name": "der Werkzeugkasten",
+ "item.toolbox.names": [
+  "werkzeugkasten",
+  "den werkzeugkasten",
+  "kasten",
+  "den kasten"
+ ],
+ "item.toolbox.description": "Der Werkzeugkasten der Erfinderin, voller kleiner Schubladen.",
+ "item.toolbox.here": "Ein großer hölzerner Werkzeugkasten steht offen auf dem Boden.",
+ "item.glasskey.name": "der Glasschlüssel",
+ "item.glasskey.names": [
+  "glasschlüssel",
+  "den glasschlüssel",
+  "dem glasschlüssel",
+  "offenen schlüssel"
+ ],
+ "item.glasskey.description": "Ein Schlüssel aus klarem Glas. Du siehst jedes Teil – wie er gemacht ist und wie er funktioniert. OFFEN ist hineingraviert.",
+ "item.glasskey.here": "Ein Glasschlüssel liegt auf dem Boden.",
+ "item.musicbox.name": "die Spieluhr",
+ "item.musicbox.names": [
+  "spieluhr",
+  "die spieluhr",
+  "der spieluhr",
+  "musikdose",
+  "die musikdose"
+ ],
+ "item.musicbox.description": "Eine kleine Spieluhr. Wenn du sie aufziehst, spielt sie ein langsames, schläfriges Wiegenlied.",
+ "item.musicbox.here": "Auf der Werkbank steht eine Spieluhr.",
+ "item.oak.name": "die alte Eiche",
+ "item.oak.names": [
+  "alte eiche",
+  "die alte eiche",
+  "eiche",
+  "die eiche",
+  "baum",
+  "den baum"
+ ],
+ "item.oak.description": "Eine riesige alte Eiche mit einem Loch im Stamm. Drinnen ist es dunkel – niemand würde je sehen, was dort versteckt ist.",
+ "item.oak.here": "Mitten im Wald steht eine riesige alte Eiche.",
+ "item.shadowkey.name": "der Schattenschlüssel",
+ "item.shadowkey.names": [
+  "schattenschlüssel",
+  "den schattenschlüssel",
+  "dem schattenschlüssel",
+  "privaten schlüssel"
+ ],
+ "item.shadowkey.description": "Ein Schlüssel, dunkel wie ein Schatten. Niemand hat gesehen, wo er lag, und niemand weiß, dass du ihn hast. PRIVAT ist hineingraviert.",
+ "item.shadowkey.here": "Zwischen den Wurzeln liegt ein dunkler Schlüssel.",
+ "item.heron.name": "der Reiher",
+ "item.heron.names": [
+  "reiher",
+  "den reiher",
+  "dem reiher",
+  "vogel",
+  "den vogel"
+ ],
+ "item.heron.description": "Ein großer grauer Reiher, sehr hungrig, wie es aussieht. An seinem Bein hängt etwas Glänzendes.",
+ "item.heron.here": "Ein grauer Reiher steht auf einem Bein im flachen Wasser.",
+ "item.featherkey.name": "der Federschlüssel",
+ "item.featherkey.names": [
+  "federschlüssel",
+  "den federschlüssel",
+  "dem federschlüssel",
+  "freien schlüssel"
+ ],
+ "item.featherkey.description": "Ein Schlüssel, leicht wie eine Feder. Er fliegt, wohin er will. FREI ist hineingraviert.",
+ "item.featherkey.here": "Im Gras liegt ein leichter Schlüssel.",
+ "item.door.name": "die Drachentür",
+ "item.door.names": [
+  "drachentür",
+  "die drachentür",
+  "tür",
+  "die tür",
+  "der tür",
+  "steintür",
+  "die steintür",
+  "schlösser"
+ ],
+ "item.door.description": "Eine große Steintür mit drei Schlüssellöchern: eines aus Glas, eines in Form einer Feder und eines schwarz wie ein Schatten.",
+ "item.door.here": "Eine große Steintür ist in den Fels gesetzt.",
+ "item.dragon.name": "der Drache",
+ "item.dragon.names": [
+  "drache",
+  "der drache",
+  "den drachen",
+  "dem drachen",
+  "drachen"
+ ],
+ "item.dragon.description": "Der Drache: riesig, rot und alt, mit Schuppen wie Kupfermünzen. Ein Auge beobachtet dich.",
+ "item.dragon.here": "Ein riesiger roter Drache liegt zusammengerollt um ein Nest aus Gold.",
+ "item.egg.name": "das Ei",
+ "item.egg.names": [
+  "ei",
+  "das ei",
+  "stimmenei",
+  "das stimmenei",
+  "drachenei",
+  "das drachenei"
+ ],
+ "item.egg.description": "Ein schwarzes Ei mit einer roten Schallwelle und vier Buchstaben: O, V, O, S. Darin hörst du ganz leise Tausende von Stimmen.",
+ "item.egg.here": "Mitten im Nest liegt ein großes schwarzes Ei.",
+ "exit.village.workshop.names": [
+  "zur werkstatt"
+ ],
+ "exit.village.workshop.here": "Auf der anderen Seite des Platzes liegt die Werkstatt der Erfinderin.",
+ "exit.village.forest.names": [
+  "in den wald",
+  "den pfad"
+ ],
+ "exit.village.forest.here": "Ein Pfad führt in den Wald.",
+ "exit.workshop.village.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.workshop.village.here": "Die Tür führt zurück hinaus ins Dorf.",
+ "exit.forest.village.names": [
+  "zurück",
+  "ins dorf"
+ ],
+ "exit.forest.village.here": "Der Pfad führt zurück ins Dorf.",
+ "exit.forest.lake.names": [
+  "zum see"
+ ],
+ "exit.forest.lake.here": "Zwischen den Bäumen glitzert ein See.",
+ "exit.forest.mountain.names": [
+  "auf den berg",
+  "hinauf",
+  "rauf"
+ ],
+ "exit.forest.mountain.here": "Ein steiler Pfad klettert den Berg hinauf.",
+ "exit.lake.forest.names": [
+  "zurück",
+  "in den wald"
+ ],
+ "exit.lake.forest.here": "Der Pfad führt zurück in den Wald.",
+ "exit.mountain.forest.names": [
+  "zurück",
+  "hinunter",
+  "runter"
+ ],
+ "exit.mountain.forest.here": "Der Pfad führt zurück hinunter in den Wald.",
+ "exit.mountain.lair.names": [
+  "in die höhle",
+  "rein",
+  "hinein"
+ ],
+ "exit.mountain.lair.here": "Hinter der Steintür liegt die Drachenhöhle.",
+ "exit.lair.mountain.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.lair.mountain.here": "Der Weg zurück hinaus zum Berghang.",
+ "exit.lair.home.names": [
+  "nach hause",
+  "heim"
+ ],
+ "exit.lair.home.here": "Der lange Weg nach Hause ins Dorf.",
+ "say.forest_dark": "Der Wald ist stockdunkel. Ohne Licht gehst du da nicht hinein.",
+ "say.door_locked": "Die Steintür rührt sich nicht. Ihre drei Schlüssellöcher warten auf drei Schlüssel.",
+ "say.need_egg": "Nicht ohne das Ei! Das ganze Dorf wartet auf seine Stimmen.",
+ "say.dragon_glare": "Als du nach dem Ei greifst, blitzt das Auge des Drachen rot auf. Ein tiefes Knurren erfüllt die Höhle. Du ziehst die Hand zurück.",
+ "say.baker_bread": "Die Bäckerin kann nicht sprechen, aber sie lächelt und zeigt auf ein warmes Brot auf dem Fensterbrett. \"Nimm es,\" flüstert sie.",
+ "say.toolbox_look": "Du öffnest die Schubladen des Werkzeugkastens eine nach der anderen. In der allerletzten liegt ein Schlüssel aus Glas!",
+ "say.oak_look": "Du greifst in das dunkle Loch der Eiche. Deine Finger schließen sich um etwas Kaltes – einen Schlüssel, dunkel wie ein Schatten.",
+ "say.heron_bread": "Du hältst das Brot hin. Der Reiher schlingt es hinunter, schüttelt sein Bein – und ein leichter kleiner Schlüssel fällt ins Gras.",
+ "say.lock_glass": "Der Glasschlüssel dreht sich mit einem hellen kleinen Klick. Ein Schloss offen.",
+ "say.lock_feather": "Der Federschlüssel flattert in sein Schlüsselloch und dreht sich von selbst. Noch ein Schloss offen.",
+ "say.lock_shadow": "Der Schattenschlüssel gleitet lautlos in das dunkle Schlüsselloch. Noch ein Schloss offen.",
+ "say.dragon_calm": "Du ziehst die Spieluhr auf. Das Wiegenlied erfüllt die Höhle. Das Auge des Drachen glüht rot, dann sanfter. \"Seit tausend Jahren hat mir niemand etwas vorgesungen,\" brummt er. \"Ich habe die Stimmen genommen, weil es hier oben so einsam war. Nimm sie. Aber komm manchmal zurück und sing.\"",
+ "say.dragon_egg": "\"Geh nur,\" brummt der Drache mit glühendem Auge. \"Stimmen sind nicht zum Wegsperren da. Sie sollen frei sein.\"",
+ "say.dragon_mountain": "Tief aus dem Berg brummt eine Stimme, und ein rotes Licht flackert im Dunkeln: \"Wer da? Wer schleicht da meinen Berg hinauf?\"",
+ "say.dragon_lair": "Ein rotes Auge öffnet sich im Dunkeln. \"Besuch,\" brummt der Drache. \"Niemand besucht mich. Alle laufen weg.\"",
+ "say.dragon_look": "\"Ja, schau mich nur an,\" brummt der Drache. \"Das tun alle, kurz bevor sie weglaufen.\"",
+ "say.dragon_1": "\"Meins,\" brummt der Drache. \"Alle Stimmen gehören mir. Sie sind die einzige Gesellschaft, die ich habe.\"",
+ "say.dragon_2": "Das Auge des Drachen glüht rot. \"Ich höre dein Herz. Es schlägt sehr laut.\"",
+ "say.dragon_3": "\"Bist du gekommen, um mein Ei zu stehlen?\" brummt der Drache. \"Alle wollen mein Ei.\"",
+ "say.dragon_4": "Der Drache seufzt, und eine Rauchwolke rollt über den Boden. \"So still. Es ist immer so still.\"",
+ "say.hint_dark": "Der Wald ist dunkel.",
+ "say.hint_lantern": "Am Brunnen im Dorf hängt eine Laterne.",
+ "say.hint_keys": "Die Drachentür braucht drei Schlüssel.",
+ "say.hint_glass": "Untersuche den Werkzeugkasten der Erfinderin.",
+ "say.hint_shadow": "Untersuche die alte Eiche im Wald.",
+ "say.hint_feather": "Der Reiher am See hat etwas am Bein.",
+ "say.hint_baker": "Untersuche die Bäckerin.",
+ "say.hint_heron": "Am See sag: benutze das Brot am Reiher.",
+ "say.hint_door": "Auf dem Berg benutze jeden Schlüssel an der Tür.",
+ "say.hint_dragon": "Der Drache muss sich beruhigen.",
+ "say.hint_musicbox": "In der Werkstatt steht eine Spieluhr.",
+ "say.hint_lullaby": "In der Höhle sag: benutze die Spieluhr am Drachen.",
+ "say.hint_egg": "Nimm das Ei.",
+ "say.hint_go": "Geh nach Hause!"
+}

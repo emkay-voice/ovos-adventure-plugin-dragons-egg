@@ -1,0 +1,273 @@
+{
+ "title": "O Ovo na caverna do dragão",
+ "names": [
+  "o ovo na caverna do dragão",
+  "o ovo do dragão",
+  "ovo do dragão",
+  "a aventura do dragão"
+ ],
+ "about": "Um dragão solitário trancou todas as vozes do mundo dentro de um ovo. Encontre as três chaves, acalme o dragão e leve as vozes para casa.",
+ "intro": [
+  "Você acorda na sua aldeia, e tem algo errado. Ninguém canta. Ninguém ri. Quando as pessoas tentam falar, só sai um sussurro.",
+  "As histórias antigas dizem que na montanha vive um dragão que coleciona vozes – e as guarda num ovo. Alguém precisa ir buscá-las."
+ ],
+ "win": [
+  "Você desce a montanha com o ovo, atravessa a floresta e chega em casa, na aldeia. Ele se abre nas suas mãos – e todas as vozes saem voando e cantando.",
+  "As pessoas riem, gritam e cantam, cada uma na sua língua. No alto da montanha, um dragão cantarola junto. Você conseguiu!"
+ ],
+ "room.village.name": "a aldeia",
+ "room.village.names": [
+  "aldeia",
+  "a aldeia",
+  "praça da aldeia"
+ ],
+ "room.village.description": "A sua aldeia. As casas são aconchegantes e as chaminés soltam fumaça – mas está silencioso demais. As pessoas só sussurram.",
+ "room.workshop.name": "a oficina",
+ "room.workshop.names": [
+  "oficina",
+  "a oficina",
+  "oficina da inventora"
+ ],
+ "room.workshop.description": "A oficina da inventora, cheia de engrenagens, molas e coisas montadas pela metade.",
+ "room.forest.name": "a floresta",
+ "room.forest.names": [
+  "floresta",
+  "a floresta",
+  "floresta antiga",
+  "bosque",
+  "o bosque"
+ ],
+ "room.forest.description": "A floresta antiga. As árvores são tão altas que as copas somem na neblina.",
+ "room.lake.name": "o lago",
+ "room.lake.names": [
+  "lago",
+  "o lago",
+  "margem",
+  "a margem"
+ ],
+ "room.lake.description": "Um lago calmo e prateado. Os juncos farfalham na margem.",
+ "room.mountain.name": "a montanha",
+ "room.mountain.names": [
+  "montanha",
+  "a montanha",
+  "encosta",
+  "a encosta"
+ ],
+ "room.mountain.description": "A encosta da montanha. Sai fumaça de uma fenda na rocha, e em algum lugar lá dentro algo enorme respira.",
+ "room.lair.name": "a caverna do dragão",
+ "room.lair.names": [
+  "caverna do dragão",
+  "a caverna do dragão",
+  "caverna",
+  "a caverna",
+  "covil",
+  "o covil"
+ ],
+ "room.lair.description": "A caverna do dragão: uma gruta enorme que brilha de ouro e de coisas perdidas.",
+ "room.home.name": "casa",
+ "room.home.names": [
+  "casa",
+  "para casa"
+ ],
+ "room.home.description": "Casa.",
+ "item.lantern.name": "a lanterna",
+ "item.lantern.names": [
+  "lanterna",
+  "a lanterna",
+  "lampião",
+  "o lampião"
+ ],
+ "item.lantern.description": "Uma velha lanterna de latão. Arde com uma luz quente e tranquila.",
+ "item.lantern.here": "Ao lado do poço está pendurada uma lanterna.",
+ "item.baker.name": "a padeira",
+ "item.baker.names": [
+  "padeira",
+  "a padeira",
+  "padaria",
+  "a padaria"
+ ],
+ "item.baker.description": "A padeira, com farinha no nariz. Ela tenta dizer bom dia, mas só sai um sussurro.",
+ "item.baker.here": "A padeira está na porta da sua padaria.",
+ "item.bread.name": "o pão",
+ "item.bread.names": [
+  "pão",
+  "o pão",
+  "broa",
+  "a broa"
+ ],
+ "item.bread.description": "Um pão redondo e quentinho, que ainda cheira a forno.",
+ "item.bread.here": "No parapeito da janela há um pão quentinho.",
+ "item.toolbox.name": "a caixa de ferramentas",
+ "item.toolbox.names": [
+  "caixa de ferramentas",
+  "a caixa de ferramentas",
+  "caixa",
+  "a caixa"
+ ],
+ "item.toolbox.description": "A caixa de ferramentas da inventora, cheia de gavetinhas.",
+ "item.toolbox.here": "Uma grande caixa de ferramentas de madeira está aberta no chão.",
+ "item.glasskey.name": "a chave de vidro",
+ "item.glasskey.names": [
+  "chave de vidro",
+  "a chave de vidro",
+  "chave aberta"
+ ],
+ "item.glasskey.description": "Uma chave de vidro transparente. Você vê cada peça – como ela é feita e como funciona. Tem a palavra ABERTO gravada.",
+ "item.glasskey.here": "Há uma chave de vidro no chão.",
+ "item.musicbox.name": "a caixinha de música",
+ "item.musicbox.names": [
+  "caixinha de música",
+  "a caixinha de música",
+  "caixa de música",
+  "a caixa de música"
+ ],
+ "item.musicbox.description": "Uma caixinha de música. Quando você dá corda, ela toca uma canção de ninar lenta e sonolenta.",
+ "item.musicbox.here": "Em cima da bancada há uma caixinha de música.",
+ "item.oak.name": "o velho carvalho",
+ "item.oak.names": [
+  "velho carvalho",
+  "o velho carvalho",
+  "carvalho",
+  "o carvalho",
+  "árvore",
+  "a árvore"
+ ],
+ "item.oak.description": "Um enorme carvalho velho com um buraco no tronco. Lá dentro está escuro – ninguém nunca veria o que está escondido ali.",
+ "item.oak.here": "No meio da floresta ergue-se um enorme carvalho velho.",
+ "item.shadowkey.name": "a chave de sombra",
+ "item.shadowkey.names": [
+  "chave de sombra",
+  "a chave de sombra",
+  "chave privada"
+ ],
+ "item.shadowkey.description": "Uma chave escura como uma sombra. Ninguém viu onde ela estava, e ninguém sabe que você a tem. Tem a palavra PRIVADO gravada.",
+ "item.shadowkey.here": "Entre as raízes há uma chave escura.",
+ "item.heron.name": "a garça",
+ "item.heron.names": [
+  "garça",
+  "a garça",
+  "pássaro",
+  "o pássaro",
+  "ave",
+  "a ave"
+ ],
+ "item.heron.description": "Uma garça cinzenta e alta, que parece estar com muita fome. Da perna dela pende algo brilhante.",
+ "item.heron.here": "Uma garça cinzenta está numa perna só na água rasa.",
+ "item.featherkey.name": "a chave de pena",
+ "item.featherkey.names": [
+  "chave de pena",
+  "a chave de pena",
+  "chave livre"
+ ],
+ "item.featherkey.description": "Uma chave leve como uma pena. Voa para onde quer. Tem a palavra LIVRE gravada.",
+ "item.featherkey.here": "Na grama há uma chave leve.",
+ "item.door.name": "a porta do dragão",
+ "item.door.names": [
+  "porta do dragão",
+  "a porta do dragão",
+  "porta",
+  "a porta",
+  "porta de pedra",
+  "fechaduras"
+ ],
+ "item.door.description": "Uma grande porta de pedra com três fechaduras: uma de vidro, uma em forma de pena e uma negra como a sombra.",
+ "item.door.here": "Na rocha há uma grande porta de pedra.",
+ "item.dragon.name": "o dragão",
+ "item.dragon.names": [
+  "dragão",
+  "o dragão"
+ ],
+ "item.dragon.description": "O dragão: enorme, vermelho e velho, com escamas como moedas de cobre. Um olho vigia você.",
+ "item.dragon.here": "Um enorme dragão vermelho está enrolado em volta de um ninho de ouro.",
+ "item.egg.name": "o ovo",
+ "item.egg.names": [
+  "ovo",
+  "o ovo",
+  "ovo das vozes",
+  "o ovo do dragão"
+ ],
+ "item.egg.description": "Um ovo preto cortado por uma onda sonora vermelha, com quatro letras: O, V, O, S. Lá dentro, bem baixinho, você ouve milhares de vozes.",
+ "item.egg.here": "No meio do ninho há um grande ovo preto.",
+ "exit.village.workshop.names": [
+  "do outro lado"
+ ],
+ "exit.village.workshop.here": "Do outro lado da praça fica a oficina da inventora.",
+ "exit.village.forest.names": [
+  "a trilha"
+ ],
+ "exit.village.forest.here": "Um caminho entra na floresta.",
+ "exit.workshop.village.names": [
+  "voltar",
+  "fora"
+ ],
+ "exit.workshop.village.here": "A porta leva de volta para fora, para a aldeia.",
+ "exit.forest.village.names": [
+  "voltar"
+ ],
+ "exit.forest.village.here": "O caminho volta para a aldeia.",
+ "exit.forest.lake.names": [
+  "a água"
+ ],
+ "exit.forest.lake.here": "Entre as árvores brilha um lago.",
+ "exit.forest.mountain.names": [
+  "acima",
+  "para cima"
+ ],
+ "exit.forest.mountain.here": "Um caminho íngreme sobe a montanha.",
+ "exit.lake.forest.names": [
+  "voltar"
+ ],
+ "exit.lake.forest.here": "O caminho volta para a floresta.",
+ "exit.mountain.forest.names": [
+  "voltar",
+  "para baixo"
+ ],
+ "exit.mountain.forest.here": "O caminho desce de volta para a floresta.",
+ "exit.mountain.lair.names": [
+  "dentro"
+ ],
+ "exit.mountain.lair.here": "Atrás da porta de pedra fica a caverna do dragão.",
+ "exit.lair.mountain.names": [
+  "voltar",
+  "fora"
+ ],
+ "exit.lair.mountain.here": "O caminho de volta para a encosta.",
+ "exit.lair.home.names": [
+  "para casa"
+ ],
+ "exit.lair.home.here": "O longo caminho para casa, para a aldeia.",
+ "say.forest_dark": "A floresta está um breu total. Sem luz você não entra ali.",
+ "say.door_locked": "A porta de pedra não se mexe. As suas três fechaduras esperam três chaves.",
+ "say.need_egg": "Sem o ovo, não! A aldeia inteira está esperando as suas vozes.",
+ "say.dragon_glare": "Quando você estende a mão para o ovo, o olho do dragão brilha vermelho. Um rosnado profundo enche a caverna. Você puxa a mão de volta.",
+ "say.baker_bread": "A padeira não consegue falar, mas sorri e aponta para um pão quentinho na janela. \"Pode levar\", sussurra.",
+ "say.toolbox_look": "Você abre as gavetinhas da caixa de ferramentas uma a uma. Na última há uma chave de vidro!",
+ "say.oak_look": "Você enfia a mão no buraco escuro do carvalho. Seus dedos se fecham em algo frio – uma chave, escura como uma sombra.",
+ "say.heron_bread": "Você estende o pão. A garça engole tudo, sacode a perna – e uma chavinha leve cai na grama.",
+ "say.lock_glass": "A chave de vidro gira com um clique claro. Uma fechadura aberta.",
+ "say.lock_feather": "A chave de pena esvoaça até a sua fechadura e gira sozinha. Mais uma fechadura aberta.",
+ "say.lock_shadow": "A chave de sombra desliza sem barulho na fechadura negra. Mais uma fechadura aberta.",
+ "say.dragon_calm": "Você dá corda na caixinha de música. A canção de ninar enche a caverna. O olho do dragão brilha vermelho, depois mais suave. \"Há mil anos ninguém canta para mim\", ele ressoa. \"Peguei as vozes porque aqui em cima era muito solitário. Leve-as. Mas volte para cantar de vez em quando.\"",
+ "say.dragon_egg": "\"Pode ir\", ressoa o dragão com o olho aceso. \"Vozes não são para guardar. Elas têm que ser livres.\"",
+ "say.dragon_mountain": "Do fundo da montanha ressoa uma voz, e uma luz vermelha tremeluz no escuro: \"Quem está aí? Quem está subindo escondido a minha montanha?\"",
+ "say.dragon_lair": "Um olho vermelho se abre no escuro. \"Visitas\", ressoa o dragão. \"Ninguém vem nunca. Todos fogem.\"",
+ "say.dragon_look": "\"Sim, olhe para mim\", ressoa o dragão. \"Todos olham, logo antes de sair correndo.\"",
+ "say.dragon_1": "\"Minhas\", ressoa o dragão. \"Todas as vozes são minhas. São a única companhia que eu tenho.\"",
+ "say.dragon_2": "O olho do dragão brilha vermelho. \"Eu ouço o seu coração. Ele bate muito alto.\"",
+ "say.dragon_3": "\"Você veio roubar o meu ovo?\", ressoa o dragão. \"Todo mundo quer o meu ovo.\"",
+ "say.dragon_4": "O dragão suspira, e uma nuvem de fumaça rola pelo chão. \"Que silêncio. É sempre tanto silêncio.\"",
+ "say.hint_dark": "A floresta está escura.",
+ "say.hint_lantern": "Ao lado do poço da aldeia está pendurada uma lanterna.",
+ "say.hint_keys": "A porta do dragão precisa de três chaves.",
+ "say.hint_glass": "Olhe na caixa de ferramentas da inventora.",
+ "say.hint_shadow": "Olhe o velho carvalho na floresta.",
+ "say.hint_feather": "A garça do lago tem algo na perna.",
+ "say.hint_baker": "Olhe a padeira.",
+ "say.hint_heron": "No lago, diga: use o pão na garça.",
+ "say.hint_door": "Na montanha, use cada chave na porta.",
+ "say.hint_dragon": "O dragão precisa se acalmar.",
+ "say.hint_musicbox": "Na oficina há uma caixinha de música.",
+ "say.hint_lullaby": "Na caverna, diga: use a caixinha de música no dragão.",
+ "say.hint_egg": "Pegue o ovo.",
+ "say.hint_go": "Vá para casa!"
+}

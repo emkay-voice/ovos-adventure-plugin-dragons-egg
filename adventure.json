@@ -1,0 +1,385 @@
+{
+ "format": 1,
+ "id": "dragons-egg",
+ "start": "village",
+ "win": "home",
+ "music": {
+  "style": "blues",
+  "tempo": 54,
+  "parts": [
+   "bass",
+   "piano",
+   "strings"
+  ],
+  "volume": 0.22
+ },
+ "win_music": {
+  "style": "pop",
+  "volume": 0.35
+ },
+ "voices": {
+  "dragon": {
+   "picture": "dragon_on",
+   "off": "dragon_off",
+   "at": [
+    688,
+    16,
+    96
+   ],
+   "rooms": [
+    "mountain",
+    "lair"
+   ],
+   "chatter": [
+    "dragon_1",
+    "dragon_2",
+    "dragon_3",
+    "dragon_4"
+   ],
+   "every": 3
+  }
+ },
+ "rooms": {
+  "village": {
+   "exits": {
+    "workshop": {},
+    "forest": {}
+   }
+  },
+  "workshop": {
+   "exits": {
+    "village": {}
+   }
+  },
+  "forest": {
+   "dark": true,
+   "dark_say": "forest_dark",
+   "exits": {
+    "village": {},
+    "lake": {},
+    "mountain": {}
+   }
+  },
+  "lake": {
+   "exits": {
+    "forest": {}
+   }
+  },
+  "mountain": {
+   "exits": {
+    "forest": {},
+    "lair": {
+     "locked": [
+      "lock_open",
+      "lock_free",
+      "lock_private"
+     ],
+     "locked_say": "door_locked"
+    }
+   }
+  },
+  "lair": {
+   "exits": {
+    "mountain": {},
+    "home": {
+     "locked": "has:egg",
+     "locked_say": "need_egg"
+    }
+   }
+  },
+  "home": {
+   "exits": {}
+  }
+ },
+ "items": {
+  "lantern": {
+   "in": "village",
+   "take": true,
+   "light": true,
+   "at": [
+    600,
+    370,
+    80
+   ]
+  },
+  "baker": {
+   "in": "village",
+   "at": [
+    120,
+    190,
+    190
+   ]
+  },
+  "bread": {
+   "in": "village",
+   "hidden": true,
+   "take": true,
+   "at": [
+    320,
+    400,
+    70
+   ]
+  },
+  "toolbox": {
+   "in": "workshop",
+   "at": [
+    90,
+    300,
+    150
+   ]
+  },
+  "glasskey": {
+   "in": "workshop",
+   "hidden": true,
+   "take": true,
+   "at": [
+    270,
+    400,
+    70
+   ]
+  },
+  "musicbox": {
+   "in": "workshop",
+   "take": true,
+   "at": [
+    520,
+    250,
+    90
+   ]
+  },
+  "oak": {
+   "in": "forest",
+   "at": [
+    80,
+    60,
+    340
+   ]
+  },
+  "shadowkey": {
+   "in": "forest",
+   "hidden": true,
+   "take": true,
+   "at": [
+    460,
+    400,
+    70
+   ]
+  },
+  "heron": {
+   "in": "lake",
+   "at": [
+    460,
+    190,
+    200
+   ]
+  },
+  "featherkey": {
+   "in": "lake",
+   "hidden": true,
+   "take": true,
+   "at": [
+    330,
+    410,
+    70
+   ]
+  },
+  "door": {
+   "in": "mountain",
+   "at": [
+    300,
+    140,
+    260
+   ]
+  },
+  "dragon": {
+   "in": "lair",
+   "at": [
+    40,
+    120,
+    380
+   ]
+  },
+  "egg": {
+   "in": "lair",
+   "take": "dragon_calm",
+   "stuck": "dragon_glare",
+   "at": [
+    540,
+    300,
+    110
+   ]
+  }
+ },
+ "actions": [
+  {
+   "look": "baker",
+   "unless": "bread_seen",
+   "set": "bread_seen",
+   "show": "bread",
+   "say": "baker_bread"
+  },
+  {
+   "look": "toolbox",
+   "unless": "glass_seen",
+   "set": "glass_seen",
+   "show": "glasskey",
+   "say": "toolbox_look"
+  },
+  {
+   "look": "oak",
+   "unless": "shadow_seen",
+   "set": "shadow_seen",
+   "show": "shadowkey",
+   "say": "oak_look"
+  },
+  {
+   "use": "bread",
+   "on": "heron",
+   "unless": "feather_seen",
+   "set": "feather_seen",
+   "remove": "bread",
+   "show": "featherkey",
+   "say": "heron_bread"
+  },
+  {
+   "use": "glasskey",
+   "on": "door",
+   "set": "lock_open",
+   "remove": "glasskey",
+   "say": "lock_glass"
+  },
+  {
+   "use": "featherkey",
+   "on": "door",
+   "set": "lock_free",
+   "remove": "featherkey",
+   "say": "lock_feather"
+  },
+  {
+   "use": "shadowkey",
+   "on": "door",
+   "set": "lock_private",
+   "remove": "shadowkey",
+   "say": "lock_shadow"
+  },
+  {
+   "use": "musicbox",
+   "on": "dragon",
+   "unless": "dragon_calm",
+   "set": "dragon_calm",
+   "voice": "dragon",
+   "say": "dragon_calm"
+  },
+  {
+   "take": "egg",
+   "needs": "dragon_calm",
+   "else": "dragon_glare",
+   "voice": "dragon",
+   "say": "dragon_egg"
+  },
+  {
+   "go": "mountain",
+   "unless": "heard_dragon",
+   "set": "heard_dragon",
+   "voice": "dragon",
+   "say": "dragon_mountain"
+  },
+  {
+   "go": "lair",
+   "unless": "in_lair",
+   "set": "in_lair",
+   "voice": "dragon",
+   "say": "dragon_lair"
+  },
+  {
+   "look": "dragon",
+   "voice": "dragon",
+   "say": "dragon_look"
+  }
+ ],
+ "hints": [
+  {
+   "unless": "has:lantern",
+   "say": [
+    "hint_dark",
+    "hint_lantern"
+   ]
+  },
+  {
+   "unless": [
+    "lock_open",
+    "has:glasskey"
+   ],
+   "say": [
+    "hint_keys",
+    "hint_glass"
+   ]
+  },
+  {
+   "unless": [
+    "lock_private",
+    "has:shadowkey"
+   ],
+   "say": [
+    "hint_shadow"
+   ]
+  },
+  {
+   "unless": [
+    "lock_free",
+    "has:featherkey",
+    "has:bread"
+   ],
+   "say": [
+    "hint_feather",
+    "hint_baker"
+   ]
+  },
+  {
+   "unless": [
+    "lock_free",
+    "has:featherkey"
+   ],
+   "say": [
+    "hint_heron"
+   ]
+  },
+  {
+   "unless": [
+    "lock_open",
+    "lock_free",
+    "lock_private"
+   ],
+   "say": [
+    "hint_door"
+   ]
+  },
+  {
+   "unless": [
+    "dragon_calm",
+    "has:musicbox"
+   ],
+   "say": [
+    "hint_dragon",
+    "hint_musicbox"
+   ]
+  },
+  {
+   "unless": "dragon_calm",
+   "say": [
+    "hint_lullaby"
+   ]
+  },
+  {
+   "unless": "has:egg",
+   "say": [
+    "hint_egg"
+   ]
+  },
+  {
+   "say": [
+    "hint_go"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "title": "Het Ei in de Drakengrot",
+ "names": [
+  "het ei in de drakengrot",
+  "het drakenei",
+  "drakenei",
+  "het drakenavontuur"
+ ],
+ "about": "Een eenzame draak heeft alle stemmen van de wereld opgesloten in een ei. Vind de drie sleutels, kalmeer de draak en breng de stemmen naar huis.",
+ "intro": [
+  "Je wordt wakker in je dorp, en er is iets mis. Niemand zingt. Niemand lacht. Als mensen proberen te praten, komt er alleen gefluister uit.",
+  "De oude verhalen zeggen dat er in de berg een draak woont die stemmen verzamelt – en ze bewaart in een ei. Iemand moet ze gaan terughalen."
+ ],
+ "win": [
+  "Je draagt het ei de berg af, door het bos en naar huis, naar het dorp. Het barst open in je handen – en alle stemmen vliegen zingend naar buiten.",
+  "Mensen lachen, roepen en zingen, ieder in zijn eigen taal. Hoog op de berg neuriet een draak mee. Het is je gelukt!"
+ ],
+ "room.village.name": "het dorp",
+ "room.village.names": [
+  "dorp",
+  "het dorp",
+  "dorpsplein",
+  "het dorpsplein"
+ ],
+ "room.village.description": "Je dorp. De huizen zijn gezellig en de schoorstenen roken – maar het is veel te stil. Mensen fluisteren alleen.",
+ "room.workshop.name": "de werkplaats",
+ "room.workshop.names": [
+  "werkplaats",
+  "de werkplaats",
+  "werkplaats van de uitvinder"
+ ],
+ "room.workshop.description": "De werkplaats van de uitvinder, vol tandwielen, veren en dingen die half in elkaar zitten.",
+ "room.forest.name": "het bos",
+ "room.forest.names": [
+  "bos",
+  "het bos",
+  "oude bos",
+  "het oude bos"
+ ],
+ "room.forest.description": "Het oude bos. De bomen zijn zo hoog dat hun kruinen in de mist verdwijnen.",
+ "room.lake.name": "het meer",
+ "room.lake.names": [
+  "meer",
+  "het meer",
+  "oever",
+  "de oever"
+ ],
+ "room.lake.description": "Een stil, zilveren meer. Het riet ritselt aan de waterkant.",
+ "room.mountain.name": "de berg",
+ "room.mountain.names": [
+  "berg",
+  "de berg",
+  "berghelling",
+  "de berghelling"
+ ],
+ "room.mountain.description": "De berghelling. Uit een spleet in de rots kringelt rook, en ergens diep vanbinnen ademt iets groots.",
+ "room.lair.name": "de drakengrot",
+ "room.lair.names": [
+  "drakengrot",
+  "de drakengrot",
+  "grot",
+  "de grot"
+ ],
+ "room.lair.description": "De drakengrot: een enorme grot die glinstert van goud en verloren dingen.",
+ "room.home.name": "thuis",
+ "room.home.names": [
+  "thuis",
+  "naar huis",
+  "huis"
+ ],
+ "room.home.description": "Thuis.",
+ "item.lantern.name": "de lantaarn",
+ "item.lantern.names": [
+  "lantaarn",
+  "de lantaarn",
+  "lamp",
+  "de lamp"
+ ],
+ "item.lantern.description": "Een oude koperen lantaarn. Hij brandt met een warm, rustig licht.",
+ "item.lantern.here": "Bij de put hangt een lantaarn.",
+ "item.baker.name": "de bakker",
+ "item.baker.names": [
+  "bakker",
+  "de bakker",
+  "bakkerij",
+  "de bakkerij"
+ ],
+ "item.baker.description": "De bakker, met meel op haar neus. Ze probeert goedemorgen te zeggen, maar er komt alleen gefluister uit.",
+ "item.baker.here": "De bakker staat in de deur van haar bakkerij.",
+ "item.bread.name": "het brood",
+ "item.bread.names": [
+  "brood",
+  "het brood",
+  "het broodje"
+ ],
+ "item.bread.description": "Een rond, warm brood dat nog naar de oven ruikt.",
+ "item.bread.here": "Op de vensterbank ligt een warm brood.",
+ "item.toolbox.name": "de gereedschapskist",
+ "item.toolbox.names": [
+  "gereedschapskist",
+  "de gereedschapskist",
+  "kist",
+  "de kist"
+ ],
+ "item.toolbox.description": "De gereedschapskist van de uitvinder, vol kleine laatjes.",
+ "item.toolbox.here": "Een grote houten gereedschapskist staat open op de vloer.",
+ "item.glasskey.name": "de glazen sleutel",
+ "item.glasskey.names": [
+  "glazen sleutel",
+  "de glazen sleutel",
+  "open sleutel"
+ ],
+ "item.glasskey.description": "Een sleutel van helder glas. Je ziet elk onderdeel – hoe hij gemaakt is en hoe hij werkt. OPEN staat erin gegraveerd.",
+ "item.glasskey.here": "Er ligt een glazen sleutel op de vloer.",
+ "item.musicbox.name": "de speeldoos",
+ "item.musicbox.names": [
+  "speeldoos",
+  "de speeldoos",
+  "muziekdoos",
+  "de muziekdoos"
+ ],
+ "item.musicbox.description": "Een kleine speeldoos. Als je hem opwindt, speelt hij een langzaam, slaperig wiegenliedje.",
+ "item.musicbox.here": "Op de werkbank staat een speeldoos.",
+ "item.oak.name": "de oude eik",
+ "item.oak.names": [
+  "oude eik",
+  "de oude eik",
+  "eik",
+  "de eik",
+  "boom",
+  "de boom"
+ ],
+ "item.oak.description": "Een enorme oude eik met een holte in de stam. Het is er donker – niemand zou ooit zien wat daar verstopt ligt.",
+ "item.oak.here": "Midden in het bos staat een enorme oude eik.",
+ "item.shadowkey.name": "de schaduwsleutel",
+ "item.shadowkey.names": [
+  "schaduwsleutel",
+  "de schaduwsleutel",
+  "privésleutel"
+ ],
+ "item.shadowkey.description": "Een sleutel zo donker als een schaduw. Niemand zag waar hij lag, en niemand weet dat jij hem hebt. PRIVÉ staat erin gegraveerd.",
+ "item.shadowkey.here": "Tussen de wortels ligt een donkere sleutel.",
+ "item.heron.name": "de reiger",
+ "item.heron.names": [
+  "reiger",
+  "de reiger",
+  "vogel",
+  "de vogel"
+ ],
+ "item.heron.description": "Een grote grijze reiger, zo te zien erg hongerig. Aan zijn poot hangt iets glimmends.",
+ "item.heron.here": "Een grijze reiger staat op één poot in het ondiepe water.",
+ "item.featherkey.name": "de veersleutel",
+ "item.featherkey.names": [
+  "veersleutel",
+  "de veersleutel",
+  "vrije sleutel"
+ ],
+ "item.featherkey.description": "Een sleutel zo licht als een veer. Hij vliegt waarheen hij wil. VRIJ staat erin gegraveerd.",
+ "item.featherkey.here": "In het gras ligt een lichte sleutel.",
+ "item.door.name": "de drakendeur",
+ "item.door.names": [
+  "drakendeur",
+  "de drakendeur",
+  "deur",
+  "de deur",
+  "stenen deur",
+  "de stenen deur",
+  "sloten"
+ ],
+ "item.door.description": "Een grote stenen deur met drie sleutelgaten: een van glas, een in de vorm van een veer en een zo zwart als een schaduw.",
+ "item.door.here": "In de rots zit een grote stenen deur.",
+ "item.dragon.name": "de draak",
+ "item.dragon.names": [
+  "draak",
+  "de draak"
+ ],
+ "item.dragon.description": "De draak: enorm, rood en oud, met schubben als koperen munten. Eén oog houdt je in de gaten.",
+ "item.dragon.here": "Een enorme rode draak ligt opgerold rond een nest van goud.",
+ "item.egg.name": "het ei",
+ "item.egg.names": [
+  "ei",
+  "het ei",
+  "stemmenei",
+  "het stemmenei",
+  "drakenei",
+  "het drakenei"
+ ],
+ "item.egg.description": "Een zwart ei met een rode geluidsgolf en vier letters: O, V, O, S. Binnenin hoor je heel zacht duizenden stemmen.",
+ "item.egg.here": "Midden in het nest ligt een groot zwart ei.",
+ "exit.village.workshop.names": [
+  "het plein over"
+ ],
+ "exit.village.workshop.here": "Aan de overkant van het plein ligt de werkplaats van de uitvinder.",
+ "exit.village.forest.names": [
+  "het pad"
+ ],
+ "exit.village.forest.here": "Een pad leidt het bos in.",
+ "exit.workshop.village.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.workshop.village.here": "De deur leidt terug naar buiten, naar het dorp.",
+ "exit.forest.village.names": [
+  "terug"
+ ],
+ "exit.forest.village.here": "Het pad leidt terug naar het dorp.",
+ "exit.forest.lake.names": [
+  "het water"
+ ],
+ "exit.forest.lake.here": "Tussen de bomen glinstert een meer.",
+ "exit.forest.mountain.names": [
+  "omhoog",
+  "naar boven"
+ ],
+ "exit.forest.mountain.here": "Een steil pad klimt de berg op.",
+ "exit.lake.forest.names": [
+  "terug"
+ ],
+ "exit.lake.forest.here": "Het pad leidt terug het bos in.",
+ "exit.mountain.forest.names": [
+  "terug",
+  "omlaag",
+  "naar beneden"
+ ],
+ "exit.mountain.forest.here": "Het pad leidt terug naar beneden, het bos in.",
+ "exit.mountain.lair.names": [
+  "naar binnen"
+ ],
+ "exit.mountain.lair.here": "Achter de stenen deur ligt de drakengrot.",
+ "exit.lair.mountain.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.lair.mountain.here": "De weg terug naar buiten, naar de berghelling.",
+ "exit.lair.home.names": [
+  "naar huis"
+ ],
+ "exit.lair.home.here": "De lange weg naar huis, naar het dorp.",
+ "say.forest_dark": "Het bos is pikdonker. Zonder licht ga je daar niet naar binnen.",
+ "say.door_locked": "De stenen deur geeft geen krimp. De drie sleutelgaten wachten op drie sleutels.",
+ "say.need_egg": "Niet zonder het ei! Het hele dorp wacht op zijn stemmen.",
+ "say.dragon_glare": "Als je naar het ei grijpt, flitst het oog van de draak rood op. Een diep gegrom vult de grot. Je trekt je hand terug.",
+ "say.baker_bread": "De bakker kan niet praten, maar ze glimlacht en wijst naar een warm brood op de vensterbank. \"Neem maar,\" fluistert ze.",
+ "say.toolbox_look": "Je trekt de laatjes van de gereedschapskist een voor een open. In het allerlaatste ligt een sleutel van glas!",
+ "say.oak_look": "Je steekt je hand in de donkere holte van de eik. Je vingers sluiten zich om iets kouds – een sleutel, donker als een schaduw.",
+ "say.heron_bread": "Je houdt het brood voor. De reiger schrokt het op, schudt met zijn poot – en een lichte kleine sleutel valt in het gras.",
+ "say.lock_glass": "De glazen sleutel draait met een helder klikje. Eén slot open.",
+ "say.lock_feather": "De veersleutel fladdert zijn sleutelgat in en draait vanzelf. Nog een slot open.",
+ "say.lock_shadow": "De schaduwsleutel glijdt geruisloos het donkere sleutelgat in. Nog een slot open.",
+ "say.dragon_calm": "Je windt de speeldoos op. Het wiegenliedje vult de grot. Het oog van de draak gloeit rood, dan zachter. \"Al duizend jaar heeft niemand voor me gezongen,\" bromt hij. \"Ik nam de stemmen omdat het hier zo eenzaam was. Neem ze mee. Maar kom af en toe terug om te zingen.\"",
+ "say.dragon_egg": "\"Ga maar,\" bromt de draak met gloeiend oog. \"Stemmen zijn er niet om op te bergen. Ze moeten vrij zijn.\"",
+ "say.dragon_mountain": "Diep uit de berg bromt een stem, en een rood licht flakkert in het donker: \"Wie is daar? Wie sluipt er mijn berg op?\"",
+ "say.dragon_lair": "In het donker gaat een rood oog open. \"Bezoek,\" bromt de draak. \"Niemand komt op bezoek. Iedereen rent weg.\"",
+ "say.dragon_look": "\"Ja, kijk maar naar me,\" bromt de draak. \"Dat doet iedereen, vlak voordat ze wegrennen.\"",
+ "say.dragon_1": "\"Van mij,\" bromt de draak. \"Alle stemmen zijn van mij. Ze zijn het enige gezelschap dat ik heb.\"",
+ "say.dragon_2": "Het oog van de draak gloeit rood. \"Ik hoor je hart. Het klopt heel hard.\"",
+ "say.dragon_3": "\"Kom je mijn ei stelen?\" bromt de draak. \"Iedereen wil mijn ei.\"",
+ "say.dragon_4": "De draak zucht, en een rookwolk rolt over de vloer. \"Zo stil. Het is altijd zo stil.\"",
+ "say.hint_dark": "Het bos is donker.",
+ "say.hint_lantern": "Bij de put in het dorp hangt een lantaarn.",
+ "say.hint_keys": "De drakendeur heeft drie sleutels nodig.",
+ "say.hint_glass": "Bekijk de gereedschapskist van de uitvinder.",
+ "say.hint_shadow": "Bekijk de oude eik in het bos.",
+ "say.hint_feather": "De reiger bij het meer heeft iets aan zijn poot.",
+ "say.hint_baker": "Bekijk de bakker.",
+ "say.hint_heron": "Zeg bij het meer: gebruik het brood op de reiger.",
+ "say.hint_door": "Gebruik op de berg elke sleutel op de deur.",
+ "say.hint_dragon": "De draak moet tot rust komen.",
+ "say.hint_musicbox": "In de werkplaats staat een speeldoos.",
+ "say.hint_lullaby": "Zeg in de grot: gebruik de speeldoos op de draak.",
+ "say.hint_egg": "Pak het ei.",
+ "say.hint_go": "Ga naar huis!"
+}

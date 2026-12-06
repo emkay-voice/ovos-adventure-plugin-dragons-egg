@@ -1,0 +1,267 @@
+{
+ "title": "L'Ou a la cova del drac",
+ "names": [
+  "l'ou a la cova del drac",
+  "l'ou del drac",
+  "ou del drac",
+  "l'aventura del drac"
+ ],
+ "about": "Un drac solitari ha tancat totes les veus del món dins d'un ou. Troba les tres claus, calma el drac i porta les veus a casa.",
+ "intro": [
+  "Et despertes al teu poble, i alguna cosa no va bé. Ningú no canta. Ningú no riu. Quan la gent intenta parlar, només en surt un xiuxiueig.",
+  "Les velles històries diuen que a la muntanya hi viu un drac que col·lecciona veus – i les guarda dins d'un ou. Algú ha d'anar a recuperar-les."
+ ],
+ "win": [
+  "Baixes la muntanya amb l'ou, travesses el bosc i arribes a casa, al poble. Se t'obre a les mans – i totes les veus surten volant i cantant.",
+  "La gent riu, crida i canta, cadascú en el seu idioma. Dalt de la muntanya, un drac taral·leja amb ells. Ho has aconseguit!"
+ ],
+ "room.village.name": "el poble",
+ "room.village.names": [
+  "poble",
+  "el poble",
+  "plaça del poble"
+ ],
+ "room.village.description": "El teu poble. Les cases són acollidores i les xemeneies fumegen – però hi ha massa silenci. La gent només xiuxiueja.",
+ "room.workshop.name": "el taller",
+ "room.workshop.names": [
+  "taller",
+  "el taller",
+  "taller de la inventora"
+ ],
+ "room.workshop.description": "El taller de la inventora, ple d'engranatges, molles i coses a mig muntar.",
+ "room.forest.name": "el bosc",
+ "room.forest.names": [
+  "bosc",
+  "el bosc",
+  "bosc vell"
+ ],
+ "room.forest.description": "El bosc vell. Els arbres són tan alts que les capçades desapareixen dins la boira.",
+ "room.lake.name": "el llac",
+ "room.lake.names": [
+  "llac",
+  "el llac",
+  "riba",
+  "la riba"
+ ],
+ "room.lake.description": "Un llac tranquil i argentat. Els joncs xiuxiuegen a la riba.",
+ "room.mountain.name": "la muntanya",
+ "room.mountain.names": [
+  "muntanya",
+  "la muntanya",
+  "vessant",
+  "el vessant"
+ ],
+ "room.mountain.description": "El vessant de la muntanya. Surt fum d'una escletxa a la roca, i en algun lloc molt endins hi respira alguna cosa enorme.",
+ "room.lair.name": "la cova del drac",
+ "room.lair.names": [
+  "cova del drac",
+  "la cova del drac",
+  "cova",
+  "la cova",
+  "cau",
+  "el cau"
+ ],
+ "room.lair.description": "La cova del drac: una gruta enorme que brilla d'or i de coses perdudes.",
+ "room.home.name": "casa",
+ "room.home.names": [
+  "casa",
+  "a casa"
+ ],
+ "room.home.description": "Casa.",
+ "item.lantern.name": "el fanal",
+ "item.lantern.names": [
+  "fanal",
+  "el fanal",
+  "llanterna",
+  "la llanterna"
+ ],
+ "item.lantern.description": "Un vell fanal de llautó. Crema amb una llum càlida i tranquil·la.",
+ "item.lantern.here": "Al costat del pou penja un fanal.",
+ "item.baker.name": "la fornera",
+ "item.baker.names": [
+  "fornera",
+  "la fornera",
+  "forn",
+  "el forn"
+ ],
+ "item.baker.description": "La fornera, amb farina al nas. Intenta dir bon dia, però només li surt un xiuxiueig.",
+ "item.baker.here": "La fornera és a la porta del seu forn.",
+ "item.bread.name": "el pa",
+ "item.bread.names": [
+  "pa",
+  "el pa",
+  "pa rodó"
+ ],
+ "item.bread.description": "Un pa rodó i calent, que encara fa olor de forn.",
+ "item.bread.here": "A l'ampit de la finestra hi ha un pa calent.",
+ "item.toolbox.name": "la caixa d'eines",
+ "item.toolbox.names": [
+  "caixa d'eines",
+  "la caixa d'eines",
+  "caixa",
+  "la caixa"
+ ],
+ "item.toolbox.description": "La caixa d'eines de la inventora, plena de calaixets.",
+ "item.toolbox.here": "Una gran caixa d'eines de fusta és oberta a terra.",
+ "item.glasskey.name": "la clau de vidre",
+ "item.glasskey.names": [
+  "clau de vidre",
+  "la clau de vidre",
+  "clau oberta"
+ ],
+ "item.glasskey.description": "Una clau de vidre transparent. En pots veure cada peça – com està feta i com funciona. Hi ha gravada la paraula OBERT.",
+ "item.glasskey.here": "Hi ha una clau de vidre a terra.",
+ "item.musicbox.name": "la capsa de música",
+ "item.musicbox.names": [
+  "capsa de música",
+  "la capsa de música"
+ ],
+ "item.musicbox.description": "Una capseta de música. Quan li dones corda, toca una cançó de bressol lenta i ensonyada.",
+ "item.musicbox.here": "Damunt el banc de treball hi ha una capsa de música.",
+ "item.oak.name": "el vell roure",
+ "item.oak.names": [
+  "vell roure",
+  "el vell roure",
+  "roure",
+  "el roure",
+  "arbre",
+  "l'arbre"
+ ],
+ "item.oak.description": "Un roure vell enorme amb un forat al tronc. Allà dins és fosc – ningú no veuria mai què hi ha amagat.",
+ "item.oak.here": "Al mig del bosc s'alça un roure vell enorme.",
+ "item.shadowkey.name": "la clau d'ombra",
+ "item.shadowkey.names": [
+  "clau d'ombra",
+  "la clau d'ombra",
+  "clau privada"
+ ],
+ "item.shadowkey.description": "Una clau fosca com una ombra. Ningú no va veure on era, i ningú no sap que la tens. Hi ha gravada la paraula PRIVAT.",
+ "item.shadowkey.here": "Entre les arrels hi ha una clau fosca.",
+ "item.heron.name": "el bernat pescaire",
+ "item.heron.names": [
+  "bernat pescaire",
+  "el bernat pescaire",
+  "bernat",
+  "el bernat",
+  "ocell",
+  "l'ocell"
+ ],
+ "item.heron.description": "Un bernat pescaire gris i alt, que sembla tenir molta gana. De la pota li penja alguna cosa brillant.",
+ "item.heron.here": "Un bernat pescaire gris s'aguanta sobre una pota a l'aigua baixa.",
+ "item.featherkey.name": "la clau de ploma",
+ "item.featherkey.names": [
+  "clau de ploma",
+  "la clau de ploma",
+  "clau lliure"
+ ],
+ "item.featherkey.description": "Una clau lleugera com una ploma. Vola on vol. Hi ha gravada la paraula LLIURE.",
+ "item.featherkey.here": "A l'herba hi ha una clau lleugera.",
+ "item.door.name": "la porta del drac",
+ "item.door.names": [
+  "porta del drac",
+  "la porta del drac",
+  "porta",
+  "la porta",
+  "porta de pedra",
+  "panys"
+ ],
+ "item.door.description": "Una gran porta de pedra amb tres panys: un de vidre, un en forma de ploma i un negre com l'ombra.",
+ "item.door.here": "A la roca hi ha una gran porta de pedra.",
+ "item.dragon.name": "el drac",
+ "item.dragon.names": [
+  "drac",
+  "el drac"
+ ],
+ "item.dragon.description": "El drac: enorme, vermell i vell, amb escates com monedes de coure. Un ull et vigila.",
+ "item.dragon.here": "Un drac vermell enorme està enroscat al voltant d'un niu d'or.",
+ "item.egg.name": "l'ou",
+ "item.egg.names": [
+  "ou",
+  "l'ou",
+  "ou de les veus",
+  "l'ou del drac"
+ ],
+ "item.egg.description": "Un ou negre travessat per una ona de so vermella, amb quatre lletres: O, V, O, S. A dins, molt fluixet, s'hi senten milers de veus.",
+ "item.egg.here": "Al mig del niu hi ha un gran ou negre.",
+ "exit.village.workshop.names": [
+  "a l'altra banda"
+ ],
+ "exit.village.workshop.here": "A l'altra banda de la plaça hi ha el taller de la inventora.",
+ "exit.village.forest.names": [
+  "el corriol"
+ ],
+ "exit.village.forest.here": "Un corriol s'endinsa al bosc.",
+ "exit.workshop.village.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.workshop.village.here": "La porta torna a portar fora, al poble.",
+ "exit.forest.village.names": [
+  "enrere"
+ ],
+ "exit.forest.village.here": "El corriol torna al poble.",
+ "exit.forest.lake.names": [
+  "l'aigua"
+ ],
+ "exit.forest.lake.here": "Entre els arbres brilla un llac.",
+ "exit.forest.mountain.names": [
+  "amunt"
+ ],
+ "exit.forest.mountain.here": "Un corriol costerut puja per la muntanya.",
+ "exit.lake.forest.names": [
+  "enrere"
+ ],
+ "exit.lake.forest.here": "El corriol torna al bosc.",
+ "exit.mountain.forest.names": [
+  "enrere",
+  "avall"
+ ],
+ "exit.mountain.forest.here": "El corriol baixa de tornada al bosc.",
+ "exit.mountain.lair.names": [
+  "dins"
+ ],
+ "exit.mountain.lair.here": "Darrere la porta de pedra hi ha la cova del drac.",
+ "exit.lair.mountain.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.lair.mountain.here": "El camí de tornada al vessant.",
+ "exit.lair.home.names": [
+  "a casa"
+ ],
+ "exit.lair.home.here": "El llarg camí a casa, al poble.",
+ "say.forest_dark": "El bosc és fosc com una gola de llop. Sense llum no hi entres.",
+ "say.door_locked": "La porta de pedra no es mou. Els seus tres panys esperen tres claus.",
+ "say.need_egg": "Sense l'ou, no! Tot el poble espera les seves veus.",
+ "say.dragon_glare": "Quan allargues la mà cap a l'ou, l'ull del drac llampurneja de vermell. Un grunyit profund omple la cova. Retires la mà.",
+ "say.baker_bread": "La fornera no pot parlar, però somriu i assenyala un pa calent a l'ampit. \"Agafa'l\", xiuxiueja.",
+ "say.toolbox_look": "Obres els calaixets de la caixa d'eines un per un. A l'últim hi ha una clau de vidre!",
+ "say.oak_look": "Fiques la mà al forat fosc del roure. Els teus dits es tanquen sobre alguna cosa freda – una clau, fosca com una ombra.",
+ "say.heron_bread": "Li ofereixes el pa. El bernat se l'empassa, sacseja la pota – i una clau lleugera cau a l'herba.",
+ "say.lock_glass": "La clau de vidre gira amb un clic clar. Un pany obert.",
+ "say.lock_feather": "La clau de ploma voleia fins al seu pany i gira tota sola. Un altre pany obert.",
+ "say.lock_shadow": "La clau d'ombra llisca sense fer soroll dins el pany negre. Un altre pany obert.",
+ "say.dragon_calm": "Dones corda a la capsa de música. La cançó de bressol omple la cova. L'ull del drac brilla vermell, després més suau. \"Fa mil anys que ningú no em canta\", retruny. \"Em vaig endur les veus perquè aquí dalt em sentia molt sol. Emporta-te-les. Però torna a cantar de tant en tant.\"",
+ "say.dragon_egg": "\"Vés, vés\", retruny el drac amb l'ull encès. \"Les veus no són per guardar-les. Han de ser lliures.\"",
+ "say.dragon_mountain": "Des del fons de la muntanya retruny una veu, i una llum vermella parpelleja a la foscor: \"Qui hi ha? Qui puja d'amagat per la meva muntanya?\"",
+ "say.dragon_lair": "Un ull vermell s'obre a la foscor. \"Visites\", retruny el drac. \"Ningú no ve mai. Tothom fuig.\"",
+ "say.dragon_look": "\"Sí, mira'm\", retruny el drac. \"Tothom ho fa, just abans de fugir corrents.\"",
+ "say.dragon_1": "\"Meves\", retruny el drac. \"Totes les veus són meves. Són l'única companyia que tinc.\"",
+ "say.dragon_2": "L'ull del drac brilla vermell. \"Sento el teu cor. Batega molt fort.\"",
+ "say.dragon_3": "\"Has vingut a robar-me l'ou?\", retruny el drac. \"Tothom vol el meu ou.\"",
+ "say.dragon_4": "El drac sospira, i un núvol de fum rodola per terra. \"Quin silenci. Sempre hi ha tant de silenci.\"",
+ "say.hint_dark": "El bosc és fosc.",
+ "say.hint_lantern": "Al costat del pou del poble penja un fanal.",
+ "say.hint_keys": "La porta del drac necessita tres claus.",
+ "say.hint_glass": "Mira dins la caixa d'eines de la inventora.",
+ "say.hint_shadow": "Mira el vell roure del bosc.",
+ "say.hint_feather": "El bernat pescaire del llac té alguna cosa a la pota.",
+ "say.hint_baker": "Mira la fornera.",
+ "say.hint_heron": "Al llac, digues: fes servir el pa al bernat.",
+ "say.hint_door": "A la muntanya, fes servir cada clau a la porta.",
+ "say.hint_dragon": "Cal calmar el drac.",
+ "say.hint_musicbox": "Al taller hi ha una capsa de música.",
+ "say.hint_lullaby": "A la cova, digues: fes servir la capsa de música al drac.",
+ "say.hint_egg": "Agafa l'ou.",
+ "say.hint_go": "Torna a casa!"
+}

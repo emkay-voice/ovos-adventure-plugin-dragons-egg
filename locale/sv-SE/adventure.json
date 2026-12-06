@@ -1,0 +1,245 @@
+{
+ "title": "Ägget i drakens grotta",
+ "names": [
+  "ägget i drakens grotta",
+  "drakens ägg",
+  "drakägget",
+  "drakäventyret"
+ ],
+ "about": "En ensam drake har stängt in alla världens röster i ett ägg. Hitta de tre nycklarna, lugna draken och ta hem rösterna.",
+ "intro": [
+  "Du vaknar i din by, och något är fel. Ingen sjunger. Ingen skrattar. När folk försöker prata kommer bara en viskning ut.",
+  "De gamla berättelserna säger att det bor en drake i berget som samlar på röster – och gömmer dem i ett ägg. Någon måste gå upp och hämta tillbaka dem."
+ ],
+ "win": [
+  "Du bär ägget nerför berget, genom skogen och hem till byn. Det spricker i dina händer – och ut flyger alla rösterna och sjunger.",
+  "Folk skrattar, ropar och sjunger, var och en på sitt eget språk. Högt uppe på berget nynnar en drake med. Du klarade det!"
+ ],
+ "room.village.name": "byn",
+ "room.village.names": [
+  "byn",
+  "torget"
+ ],
+ "room.village.description": "Din by. Husen är mysiga och skorstenarna ryker – men här är alldeles för tyst. Folk bara viskar.",
+ "room.workshop.name": "verkstaden",
+ "room.workshop.names": [
+  "verkstaden",
+  "uppfinnarens verkstad"
+ ],
+ "room.workshop.description": "Uppfinnarens verkstad, full av kugghjul, fjädrar och saker som är halvt ihopsatta.",
+ "room.forest.name": "skogen",
+ "room.forest.names": [
+  "skogen",
+  "den gamla skogen"
+ ],
+ "room.forest.description": "Den gamla skogen. Träden är så höga att topparna försvinner i dimman.",
+ "room.lake.name": "sjön",
+ "room.lake.names": [
+  "sjön",
+  "stranden"
+ ],
+ "room.lake.description": "En stilla, silverblank sjö. Vassen prasslar vid vattenbrynet.",
+ "room.mountain.name": "berget",
+ "room.mountain.names": [
+  "berget",
+  "bergssidan"
+ ],
+ "room.mountain.description": "Bergssidan. Rök driver ut ur en spricka i klippan, och någonstans djupt därinne andas något stort.",
+ "room.lair.name": "drakens grotta",
+ "room.lair.names": [
+  "drakens grotta",
+  "grottan",
+  "drakgrottan"
+ ],
+ "room.lair.description": "Drakens grotta: en jättestor grotta som glittrar av guld och borttappade saker.",
+ "room.home.name": "hem",
+ "room.home.names": [
+  "hem",
+  "vägen hem"
+ ],
+ "room.home.description": "Hem.",
+ "item.lantern.name": "lyktan",
+ "item.lantern.names": [
+  "lyktan",
+  "lanternan",
+  "lampan"
+ ],
+ "item.lantern.description": "En gammal mässingslykta. Den brinner med ett varmt, stadigt sken.",
+ "item.lantern.here": "En lykta hänger vid brunnen.",
+ "item.baker.name": "bagaren",
+ "item.baker.names": [
+  "bagaren",
+  "bageriet"
+ ],
+ "item.baker.description": "Bagaren med mjöl på näsan. Hon försöker säga god morgon, men bara en viskning kommer ut.",
+ "item.baker.here": "Bagaren står i dörren till sitt bageri.",
+ "item.bread.name": "brödet",
+ "item.bread.names": [
+  "brödet",
+  "bröd",
+  "limpan"
+ ],
+ "item.bread.description": "Ett runt, varmt bröd som fortfarande doftar ugn.",
+ "item.bread.here": "Ett varmt bröd ligger i fönstret.",
+ "item.toolbox.name": "verktygslådan",
+ "item.toolbox.names": [
+  "verktygslådan",
+  "lådan"
+ ],
+ "item.toolbox.description": "Uppfinnarens verktygslåda, full av små lådor.",
+ "item.toolbox.here": "En stor verktygslåda av trä står öppen på golvet.",
+ "item.glasskey.name": "glasnyckeln",
+ "item.glasskey.names": [
+  "glasnyckeln",
+  "den öppna nyckeln"
+ ],
+ "item.glasskey.description": "En nyckel av klart glas. Du kan se varenda del av den – hur den är gjord och hur den fungerar. ÖPPEN är ingraverat i den.",
+ "item.glasskey.here": "En glasnyckel ligger på golvet.",
+ "item.musicbox.name": "speldosan",
+ "item.musicbox.names": [
+  "speldosan",
+  "musikdosan"
+ ],
+ "item.musicbox.description": "En liten speldosa. När du drar upp den spelar den en långsam, sömnig vaggvisa.",
+ "item.musicbox.here": "En speldosa står på arbetsbänken.",
+ "item.oak.name": "den gamla eken",
+ "item.oak.names": [
+  "den gamla eken",
+  "eken",
+  "trädet"
+ ],
+ "item.oak.description": "En jättelik gammal ek med ett hål i stammen. Det är mörkt därinne – ingen skulle någonsin se vad som är gömt där.",
+ "item.oak.here": "En jättelik gammal ek står mitt i skogen.",
+ "item.shadowkey.name": "skuggnyckeln",
+ "item.shadowkey.names": [
+  "skuggnyckeln",
+  "den privata nyckeln"
+ ],
+ "item.shadowkey.description": "En nyckel lika mörk som en skugga. Ingen såg var den låg, och ingen vet att du har den. PRIVAT är ingraverat i den.",
+ "item.shadowkey.here": "En mörk nyckel ligger bland rötterna.",
+ "item.heron.name": "hägern",
+ "item.heron.names": [
+  "hägern",
+  "fågeln"
+ ],
+ "item.heron.description": "En lång, grå häger, mycket hungrig av utseendet att döma. Något glänsande hänger från benet.",
+ "item.heron.here": "En grå häger står på ett ben i strandkanten.",
+ "item.featherkey.name": "fjädernyckeln",
+ "item.featherkey.names": [
+  "fjädernyckeln",
+  "den fria nyckeln"
+ ],
+ "item.featherkey.description": "En nyckel lätt som en fjäder. Den flyger vart den vill. FRI är ingraverat i den.",
+ "item.featherkey.here": "En lätt nyckel ligger i gräset.",
+ "item.door.name": "drakens dörr",
+ "item.door.names": [
+  "drakens dörr",
+  "dörren",
+  "stendörren",
+  "låsen"
+ ],
+ "item.door.description": "En stor stendörr med tre nyckelhål: ett av glas, ett format som en fjäder och ett svart som en skugga.",
+ "item.door.here": "En stor stendörr sitter i klippan.",
+ "item.dragon.name": "draken",
+ "item.dragon.names": [
+  "draken"
+ ],
+ "item.dragon.description": "Draken: jättestor, röd och gammal, med fjäll som kopparmynt. Ena ögat håller koll på dig.",
+ "item.dragon.here": "En jättelik röd drake ligger hoprullad runt ett bo av guld.",
+ "item.egg.name": "ägget",
+ "item.egg.names": [
+  "ägget",
+  "röstägget",
+  "drakens ägg"
+ ],
+ "item.egg.description": "Ett svart ägg med en röd ljudvåg över och fyra bokstäver: O, V, O, S. Inuti det hör du svagt tusentals röster.",
+ "item.egg.here": "Mitt i boet ligger ett stort svart ägg.",
+ "exit.village.workshop.names": [
+  "verkstaden"
+ ],
+ "exit.village.workshop.here": "På andra sidan torget ligger uppfinnarens verkstad.",
+ "exit.village.forest.names": [
+  "skogen",
+  "stigen"
+ ],
+ "exit.village.forest.here": "En stig leder in i skogen.",
+ "exit.workshop.village.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.workshop.village.here": "Dörren leder tillbaka ut till byn.",
+ "exit.forest.village.names": [
+  "tillbaka",
+  "byn"
+ ],
+ "exit.forest.village.here": "Stigen leder tillbaka till byn.",
+ "exit.forest.lake.names": [
+  "sjön"
+ ],
+ "exit.forest.lake.here": "Mellan träden glittrar en sjö.",
+ "exit.forest.mountain.names": [
+  "berget",
+  "upp"
+ ],
+ "exit.forest.mountain.here": "En brant stig klättrar uppför berget.",
+ "exit.lake.forest.names": [
+  "tillbaka",
+  "skogen"
+ ],
+ "exit.lake.forest.here": "Stigen leder tillbaka in i skogen.",
+ "exit.mountain.forest.names": [
+  "tillbaka",
+  "ner",
+  "skogen"
+ ],
+ "exit.mountain.forest.here": "Stigen leder tillbaka ner i skogen.",
+ "exit.mountain.lair.names": [
+  "grottan",
+  "in"
+ ],
+ "exit.mountain.lair.here": "Bakom stendörren ligger drakens grotta.",
+ "exit.lair.mountain.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.lair.mountain.here": "Vägen tillbaka ut till bergssidan.",
+ "exit.lair.home.names": [
+  "hem",
+  "vägen hem"
+ ],
+ "exit.lair.home.here": "Den långa vägen hem till byn.",
+ "say.forest_dark": "Skogen är kolsvart. Du går inte in där utan ljus.",
+ "say.door_locked": "Stendörren rubbas inte. Dess tre nyckelhål väntar på tre nycklar.",
+ "say.need_egg": "Inte utan ägget! Hela byn väntar på sina röster.",
+ "say.dragon_glare": "När du sträcker dig efter ägget lyser drakens öga rött. Ett djupt morrande fyller grottan. Du drar tillbaka handen.",
+ "say.baker_bread": "Bagaren kan inte prata, men hon ler och pekar på ett varmt bröd i fönstret. \"Ta det,\" viskar hon.",
+ "say.toolbox_look": "Du öppnar verktygslådans lådor en efter en. I den allra sista ligger en nyckel av glas!",
+ "say.oak_look": "Du sticker in handen i ekens mörka hål. Fingrarna sluter sig om något kallt – en nyckel, mörk som en skugga.",
+ "say.heron_bread": "Du håller fram brödet. Hägern slukar det, skakar på benet – och en lätt liten nyckel faller ner i gräset.",
+ "say.lock_glass": "Glasnyckeln vrids om med ett klart litet klick. Ett lås öppet.",
+ "say.lock_feather": "Fjädernyckeln fladdrar in i sitt nyckelhål och vrider sig själv. Ännu ett lås öppet.",
+ "say.lock_shadow": "Skuggnyckeln glider ljudlöst in i det mörka nyckelhålet. Ännu ett lås öppet.",
+ "say.dragon_calm": "Du drar upp speldosan. Vaggvisan fyller grottan. Drakens öga glöder rött, sedan mjukare. \"Ingen har sjungit för mig på tusen år,\" mullrar den. \"Jag tog rösterna för att det var så ensamt här uppe. Ta dem. Men kom tillbaka och sjung ibland.\"",
+ "say.dragon_egg": "\"Gå du,\" mullrar draken med glödande öga. \"Röster är inte till för att gömmas. De ska vara fria.\"",
+ "say.dragon_mountain": "Djupt inifrån berget mullrar en röst, och ett rött ljus fladdrar i mörkret: \"Vem där? Vem är det som smyger uppför mitt berg?\"",
+ "say.dragon_lair": "Ett rött öga öppnas i mörkret. \"Gäster,\" mullrar draken. \"Ingen hälsar på. Alla springer.\"",
+ "say.dragon_look": "\"Ja, titta på mig,\" mullrar draken. \"Det gör alla, precis innan de springer sin väg.\"",
+ "say.dragon_1": "\"Mina,\" mullrar draken. \"Alla röster är mina. De är det enda sällskap jag har.\"",
+ "say.dragon_2": "Drakens öga glöder rött. \"Jag hör ditt hjärta. Det slår väldigt högt.\"",
+ "say.dragon_3": "\"Har du kommit för att stjäla mitt ägg?\" mullrar draken. \"Alla vill ha mitt ägg.\"",
+ "say.dragon_4": "Draken suckar, och ett moln av rök rullar över golvet. \"Så tyst. Det är alltid så tyst.\"",
+ "say.hint_dark": "Skogen är mörk.",
+ "say.hint_lantern": "Det hänger en lykta vid brunnen i byn.",
+ "say.hint_keys": "Drakens dörr behöver tre nycklar.",
+ "say.hint_glass": "Titta i uppfinnarens verktygslåda.",
+ "say.hint_shadow": "Titta på den gamla eken i skogen.",
+ "say.hint_feather": "Hägern vid sjön har något på benet.",
+ "say.hint_baker": "Titta på bagaren.",
+ "say.hint_heron": "Vid sjön, säg: använd brödet på hägern.",
+ "say.hint_door": "På berget, använd varje nyckel på dörren.",
+ "say.hint_dragon": "Draken behöver lugnas.",
+ "say.hint_musicbox": "Det står en speldosa i verkstaden.",
+ "say.hint_lullaby": "I grottan, säg: använd speldosan på draken.",
+ "say.hint_egg": "Ta ägget.",
+ "say.hint_go": "Gå hem!"
+}

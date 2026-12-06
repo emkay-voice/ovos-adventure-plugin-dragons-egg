@@ -1,0 +1,274 @@
+{
+ "title": "The Dragon's Egg",
+ "names": [
+  "the dragon's egg",
+  "the dragons egg",
+  "dragon's egg",
+  "the dragon adventure"
+ ],
+ "about": "A lonely dragon has shut all the world's voices inside an egg. Find the three keys, calm the dragon and bring the voices home.",
+ "intro": [
+  "You wake up in your village, and something is wrong. Nobody sings. Nobody laughs. When people try to talk, only a whisper comes out.",
+  "The old stories say there's a dragon in the mountain that collects voices – and keeps them in an egg. Somebody has to go and get them back."
+ ],
+ "win": [
+  "You carry the egg down the mountain, through the forest and home to the village. It cracks open in your hands – and out fly all the voices, singing.",
+  "People laugh, shout and sing, each in their own language. High on the mountain a dragon is humming along. You did it!"
+ ],
+ "room.village.name": "the village",
+ "room.village.names": [
+  "village",
+  "the village",
+  "the square"
+ ],
+ "room.village.description": "Your village. The houses are cosy and the chimneys smoke – but it is far too quiet. People only whisper.",
+ "room.workshop.name": "the workshop",
+ "room.workshop.names": [
+  "workshop",
+  "the workshop",
+  "the tinker's workshop"
+ ],
+ "room.workshop.description": "The tinker's workshop, full of cogs, springs and things half put together.",
+ "room.forest.name": "the forest",
+ "room.forest.names": [
+  "forest",
+  "the forest",
+  "the woods",
+  "woods"
+ ],
+ "room.forest.description": "The old forest. The trees are so tall that their tops vanish in the mist.",
+ "room.lake.name": "the lake",
+ "room.lake.names": [
+  "lake",
+  "the lake",
+  "the shore"
+ ],
+ "room.lake.description": "A still, silver lake. Reeds rustle at the water's edge.",
+ "room.mountain.name": "the mountain",
+ "room.mountain.names": [
+  "mountain",
+  "the mountain",
+  "the mountainside"
+ ],
+ "room.mountain.description": "The mountainside. Smoke drifts from a crack in the rock, and somewhere deep inside something big is breathing.",
+ "room.lair.name": "the dragon's lair",
+ "room.lair.names": [
+  "dragon's lair",
+  "lair",
+  "the lair",
+  "the cave",
+  "cave"
+ ],
+ "room.lair.description": "The dragon's lair: a huge cave glittering with gold and lost things.",
+ "room.home.name": "home",
+ "room.home.names": [
+  "home",
+  "the way home"
+ ],
+ "room.home.description": "Home.",
+ "item.lantern.name": "the lantern",
+ "item.lantern.names": [
+  "lantern",
+  "the lantern",
+  "lamp",
+  "the lamp"
+ ],
+ "item.lantern.description": "An old brass lantern. It burns with a warm, steady light.",
+ "item.lantern.here": "A lantern hangs by the well.",
+ "item.baker.name": "the baker",
+ "item.baker.names": [
+  "baker",
+  "the baker",
+  "the bakery"
+ ],
+ "item.baker.description": "The baker, with flour on her nose. She tries to say good morning, but only a whisper comes out.",
+ "item.baker.here": "The baker stands in the door of her bakery.",
+ "item.bread.name": "the bread",
+ "item.bread.names": [
+  "bread",
+  "the bread",
+  "the loaf",
+  "loaf"
+ ],
+ "item.bread.description": "A round, warm loaf, still smelling of the oven.",
+ "item.bread.here": "A warm loaf lies on the window sill.",
+ "item.toolbox.name": "the toolbox",
+ "item.toolbox.names": [
+  "toolbox",
+  "the toolbox",
+  "the box"
+ ],
+ "item.toolbox.description": "The tinker's toolbox, full of little drawers.",
+ "item.toolbox.here": "A big wooden toolbox stands open on the floor.",
+ "item.glasskey.name": "the glass key",
+ "item.glasskey.names": [
+  "glass key",
+  "the glass key",
+  "the open key"
+ ],
+ "item.glasskey.description": "A key made of clear glass. You can see every part of it – how it's made and how it works. The word OPEN is etched into it.",
+ "item.glasskey.here": "A glass key lies on the floor.",
+ "item.musicbox.name": "the music box",
+ "item.musicbox.names": [
+  "music box",
+  "the music box",
+  "musicbox"
+ ],
+ "item.musicbox.description": "A little music box. When you wind it, it plays a slow, sleepy lullaby.",
+ "item.musicbox.here": "A music box stands on the workbench.",
+ "item.oak.name": "the old oak",
+ "item.oak.names": [
+  "old oak",
+  "the old oak",
+  "oak",
+  "the oak",
+  "the tree",
+  "tree"
+ ],
+ "item.oak.description": "An enormous old oak with a hollow in its trunk. It's dark inside – nobody would ever see what's hidden there.",
+ "item.oak.here": "An enormous old oak stands in the middle of the forest.",
+ "item.shadowkey.name": "the shadow key",
+ "item.shadowkey.names": [
+  "shadow key",
+  "the shadow key",
+  "the private key"
+ ],
+ "item.shadowkey.description": "A key as dark as a shadow. Nobody saw where it lay, and nobody knows you have it. The word PRIVATE is etched into it.",
+ "item.shadowkey.here": "A dark key lies among the roots.",
+ "item.heron.name": "the heron",
+ "item.heron.names": [
+  "heron",
+  "the heron",
+  "the bird",
+  "bird"
+ ],
+ "item.heron.description": "A tall grey heron, very hungry by the look of it. Something shiny hangs from its leg.",
+ "item.heron.here": "A grey heron stands on one leg in the shallows.",
+ "item.featherkey.name": "the feather key",
+ "item.featherkey.names": [
+  "feather key",
+  "the feather key",
+  "the free key"
+ ],
+ "item.featherkey.description": "A key as light as a feather. It flies wherever it likes. The word FREE is etched into it.",
+ "item.featherkey.here": "A light key lies in the grass.",
+ "item.door.name": "the dragon's door",
+ "item.door.names": [
+  "dragon's door",
+  "door",
+  "the door",
+  "the stone door",
+  "the locks"
+ ],
+ "item.door.description": "A great stone door with three keyholes: one of glass, one shaped like a feather, one black as a shadow.",
+ "item.door.here": "A great stone door is set into the rock.",
+ "item.dragon.name": "the dragon",
+ "item.dragon.names": [
+  "dragon",
+  "the dragon"
+ ],
+ "item.dragon.description": "The dragon: huge, red and old, with scales like copper coins. One eye watches you.",
+ "item.dragon.here": "A huge red dragon lies curled around a nest of gold.",
+ "item.egg.name": "the egg",
+ "item.egg.names": [
+  "egg",
+  "the egg",
+  "the voice egg",
+  "the dragon's egg"
+ ],
+ "item.egg.description": "A black egg with a red sound wave across it and four letters: O, V, O, S. Inside it, faintly, you can hear thousands of voices.",
+ "item.egg.here": "In the middle of the nest lies a big black egg.",
+ "exit.village.workshop.names": [
+  "the workshop",
+  "workshop"
+ ],
+ "exit.village.workshop.here": "Across the square is the tinker's workshop.",
+ "exit.village.forest.names": [
+  "the forest",
+  "forest",
+  "the path"
+ ],
+ "exit.village.forest.here": "A path leads into the forest.",
+ "exit.workshop.village.names": [
+  "back",
+  "out"
+ ],
+ "exit.workshop.village.here": "The door leads back out to the village.",
+ "exit.forest.village.names": [
+  "back",
+  "the village"
+ ],
+ "exit.forest.village.here": "The path leads back to the village.",
+ "exit.forest.lake.names": [
+  "the lake",
+  "lake"
+ ],
+ "exit.forest.lake.here": "Between the trees glitters a lake.",
+ "exit.forest.mountain.names": [
+  "the mountain",
+  "mountain",
+  "up"
+ ],
+ "exit.forest.mountain.here": "A steep path climbs up the mountain.",
+ "exit.lake.forest.names": [
+  "back",
+  "the forest"
+ ],
+ "exit.lake.forest.here": "The path leads back into the forest.",
+ "exit.mountain.forest.names": [
+  "back",
+  "down",
+  "the forest"
+ ],
+ "exit.mountain.forest.here": "The path leads back down into the forest.",
+ "exit.mountain.lair.names": [
+  "the cave",
+  "cave",
+  "in"
+ ],
+ "exit.mountain.lair.here": "Behind the stone door lies the dragon's lair.",
+ "exit.lair.mountain.names": [
+  "back",
+  "out"
+ ],
+ "exit.lair.mountain.here": "The way back out to the mountainside.",
+ "exit.lair.home.names": [
+  "home",
+  "the way home"
+ ],
+ "exit.lair.home.here": "The long way home to the village.",
+ "say.forest_dark": "The forest is pitch dark. You won't go in there without a light.",
+ "say.door_locked": "The stone door doesn't move. Its three keyholes are waiting for three keys.",
+ "say.need_egg": "Not without the egg! The whole village is waiting for its voices.",
+ "say.dragon_glare": "As you reach for the egg, the dragon's eye flashes red. A deep growl fills the cave. You pull your hand back.",
+ "say.baker_bread": "The baker can't speak, but she smiles and points at a warm loaf on the window sill. \"Take it,\" she whispers.",
+ "say.toolbox_look": "You open the toolbox's drawers one by one. In the very last one lies a key made of glass!",
+ "say.oak_look": "You reach into the dark hollow of the oak. Your fingers close around something cold – a key, dark as a shadow.",
+ "say.heron_bread": "You hold out the bread. The heron gulps it down, shakes its leg – and a light little key falls into the grass.",
+ "say.lock_glass": "The glass key turns with a clear little click. One lock open.",
+ "say.lock_feather": "The feather key flutters into its keyhole and turns by itself. Another lock open.",
+ "say.lock_shadow": "The shadow key slips into the dark keyhole without a sound. Another lock open.",
+ "say.dragon_calm": "You wind the music box. The lullaby fills the cave. The dragon's eye glows red, then softer. \"Nobody has sung to me in a thousand years,\" it rumbles. \"I took the voices because it was so lonely up here. Take them. But come back and sing sometimes.\"",
+ "say.dragon_egg": "\"Go on,\" rumbles the dragon, its eye glowing. \"Voices are not for keeping. They should be free.\"",
+ "say.dragon_mountain": "From deep inside the mountain a voice rumbles, and a red light flickers in the dark: \"Who's there? Who is creeping up my mountain?\"",
+ "say.dragon_lair": "A red eye opens in the dark. \"Visitors,\" rumbles the dragon. \"Nobody visits. Everybody runs.\"",
+ "say.dragon_look": "\"Yes, look at me,\" rumbles the dragon. \"Everybody does, just before they run away.\"",
+ "say.dragon_1": "\"Mine,\" rumbles the dragon. \"All the voices are mine. They're the only company I have.\"",
+ "say.dragon_2": "The dragon's eye glows red. \"I can hear your heart. It's very loud.\"",
+ "say.dragon_3": "\"Have you come to steal my egg?\" rumbles the dragon. \"Everybody wants my egg.\"",
+ "say.dragon_4": "The dragon sighs, and a cloud of smoke rolls across the floor. \"So quiet. It's always so quiet.\"",
+ "say.hint_dark": "The forest is dark.",
+ "say.hint_lantern": "There's a lantern by the well in the village.",
+ "say.hint_keys": "The dragon's door needs three keys.",
+ "say.hint_glass": "Look in the tinker's toolbox.",
+ "say.hint_shadow": "Look at the old oak in the forest.",
+ "say.hint_feather": "The heron by the lake has something on its leg.",
+ "say.hint_baker": "Look at the baker.",
+ "say.hint_heron": "At the lake, say: use the bread on the heron.",
+ "say.hint_door": "On the mountain, use each key on the door.",
+ "say.hint_dragon": "The dragon needs calming.",
+ "say.hint_musicbox": "There's a music box in the workshop.",
+ "say.hint_lullaby": "In the lair, say: use the music box on the dragon.",
+ "say.hint_egg": "Take the egg.",
+ "say.hint_go": "Go home!"
+}

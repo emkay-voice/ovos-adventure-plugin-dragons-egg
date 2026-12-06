@@ -1,0 +1,272 @@
+{
+ "title": "L'Œuf dans l'antre du dragon",
+ "names": [
+  "l'œuf dans l'antre du dragon",
+  "l'œuf du dragon",
+  "œuf du dragon",
+  "l'aventure du dragon"
+ ],
+ "about": "Un dragon solitaire a enfermé toutes les voix du monde dans un œuf. Trouve les trois clés, calme le dragon et ramène les voix à la maison.",
+ "intro": [
+  "Tu te réveilles dans ton village, et quelque chose ne va pas. Personne ne chante. Personne ne rit. Quand les gens essaient de parler, seul un murmure sort.",
+  "Les vieilles histoires racontent qu'un dragon vit dans la montagne et collectionne les voix – qu'il garde dans un œuf. Quelqu'un doit aller les reprendre."
+ ],
+ "win": [
+  "Tu descends la montagne avec l'œuf, traverses la forêt et rentres au village. Il se fend entre tes mains – et toutes les voix s'envolent en chantant.",
+  "Les gens rient, crient et chantent, chacun dans sa langue. Tout en haut de la montagne, un dragon fredonne avec eux. Tu as réussi !"
+ ],
+ "room.village.name": "le village",
+ "room.village.names": [
+  "village",
+  "le village",
+  "place du village"
+ ],
+ "room.village.description": "Ton village. Les maisons sont douillettes et les cheminées fument – mais tout est bien trop silencieux. Les gens ne font que chuchoter.",
+ "room.workshop.name": "l'atelier",
+ "room.workshop.names": [
+  "atelier",
+  "l'atelier",
+  "atelier de l'inventrice"
+ ],
+ "room.workshop.description": "L'atelier de l'inventrice, plein d'engrenages, de ressorts et de choses à moitié montées.",
+ "room.forest.name": "la forêt",
+ "room.forest.names": [
+  "forêt",
+  "la forêt",
+  "vieille forêt",
+  "bois",
+  "le bois"
+ ],
+ "room.forest.description": "La vieille forêt. Les arbres sont si hauts que leurs cimes disparaissent dans la brume.",
+ "room.lake.name": "le lac",
+ "room.lake.names": [
+  "lac",
+  "le lac",
+  "rive",
+  "la rive"
+ ],
+ "room.lake.description": "Un lac calme et argenté. Les roseaux bruissent au bord de l'eau.",
+ "room.mountain.name": "la montagne",
+ "room.mountain.names": [
+  "montagne",
+  "la montagne",
+  "flanc de la montagne"
+ ],
+ "room.mountain.description": "Le flanc de la montagne. De la fumée sort d'une fente dans la roche, et quelque part tout au fond, quelque chose de très grand respire.",
+ "room.lair.name": "l'antre du dragon",
+ "room.lair.names": [
+  "antre du dragon",
+  "l'antre du dragon",
+  "antre",
+  "l'antre",
+  "grotte",
+  "la grotte"
+ ],
+ "room.lair.description": "L'antre du dragon : une immense grotte qui scintille d'or et d'objets perdus.",
+ "room.home.name": "la maison",
+ "room.home.names": [
+  "maison",
+  "la maison",
+  "chez moi"
+ ],
+ "room.home.description": "La maison.",
+ "item.lantern.name": "la lanterne",
+ "item.lantern.names": [
+  "lanterne",
+  "la lanterne",
+  "lampe",
+  "la lampe"
+ ],
+ "item.lantern.description": "Une vieille lanterne en laiton. Elle brûle d'une lumière chaude et tranquille.",
+ "item.lantern.here": "Une lanterne est accrochée près du puits.",
+ "item.baker.name": "la boulangère",
+ "item.baker.names": [
+  "boulangère",
+  "la boulangère",
+  "boulangerie",
+  "la boulangerie"
+ ],
+ "item.baker.description": "La boulangère, de la farine sur le nez. Elle essaie de dire bonjour, mais seul un murmure sort.",
+ "item.baker.here": "La boulangère se tient sur le seuil de sa boulangerie.",
+ "item.bread.name": "le pain",
+ "item.bread.names": [
+  "pain",
+  "le pain",
+  "miche",
+  "la miche"
+ ],
+ "item.bread.description": "Un pain rond et chaud, qui sent encore le four.",
+ "item.bread.here": "Un pain chaud est posé sur le rebord de la fenêtre.",
+ "item.toolbox.name": "la boîte à outils",
+ "item.toolbox.names": [
+  "boîte à outils",
+  "la boîte à outils",
+  "caisse",
+  "la caisse"
+ ],
+ "item.toolbox.description": "La boîte à outils de l'inventrice, pleine de petits tiroirs.",
+ "item.toolbox.here": "Une grande boîte à outils en bois est ouverte par terre.",
+ "item.glasskey.name": "la clé de verre",
+ "item.glasskey.names": [
+  "clé de verre",
+  "la clé de verre",
+  "clé ouverte"
+ ],
+ "item.glasskey.description": "Une clé en verre transparent. Tu en vois chaque pièce – comment elle est faite et comment elle marche. Le mot OUVERT y est gravé.",
+ "item.glasskey.here": "Une clé de verre traîne par terre.",
+ "item.musicbox.name": "la boîte à musique",
+ "item.musicbox.names": [
+  "boîte à musique",
+  "la boîte à musique"
+ ],
+ "item.musicbox.description": "Une petite boîte à musique. Quand on la remonte, elle joue une berceuse lente et ensommeillée.",
+ "item.musicbox.here": "Une boîte à musique est posée sur l'établi.",
+ "item.oak.name": "le vieux chêne",
+ "item.oak.names": [
+  "vieux chêne",
+  "le vieux chêne",
+  "chêne",
+  "le chêne",
+  "arbre",
+  "l'arbre"
+ ],
+ "item.oak.description": "Un énorme vieux chêne avec un creux dans le tronc. Il fait noir là-dedans – personne ne verrait jamais ce qui y est caché.",
+ "item.oak.here": "Un énorme vieux chêne se dresse au milieu de la forêt.",
+ "item.shadowkey.name": "la clé d'ombre",
+ "item.shadowkey.names": [
+  "clé d'ombre",
+  "la clé d'ombre",
+  "clé privée"
+ ],
+ "item.shadowkey.description": "Une clé sombre comme une ombre. Personne n'a vu où elle était, et personne ne sait que tu l'as. Le mot PRIVÉ y est gravé.",
+ "item.shadowkey.here": "Une clé sombre est posée entre les racines.",
+ "item.heron.name": "le héron",
+ "item.heron.names": [
+  "héron",
+  "le héron",
+  "oiseau",
+  "l'oiseau"
+ ],
+ "item.heron.description": "Un grand héron gris, qui a l'air d'avoir très faim. Quelque chose de brillant pend à sa patte.",
+ "item.heron.here": "Un héron gris se tient sur une patte dans l'eau peu profonde.",
+ "item.featherkey.name": "la clé de plume",
+ "item.featherkey.names": [
+  "clé de plume",
+  "la clé de plume",
+  "clé libre"
+ ],
+ "item.featherkey.description": "Une clé légère comme une plume. Elle s'envole où elle veut. Le mot LIBRE y est gravé.",
+ "item.featherkey.here": "Une clé légère est posée dans l'herbe.",
+ "item.door.name": "la porte du dragon",
+ "item.door.names": [
+  "porte du dragon",
+  "la porte du dragon",
+  "porte",
+  "la porte",
+  "porte de pierre",
+  "serrures"
+ ],
+ "item.door.description": "Une grande porte de pierre avec trois serrures : une en verre, une en forme de plume et une noire comme l'ombre.",
+ "item.door.here": "Une grande porte de pierre est encastrée dans la roche.",
+ "item.dragon.name": "le dragon",
+ "item.dragon.names": [
+  "dragon",
+  "le dragon"
+ ],
+ "item.dragon.description": "Le dragon : énorme, rouge et vieux, avec des écailles comme des pièces de cuivre. Un œil te surveille.",
+ "item.dragon.here": "Un énorme dragon rouge est enroulé autour d'un nid d'or.",
+ "item.egg.name": "l'œuf",
+ "item.egg.names": [
+  "œuf",
+  "l'œuf",
+  "oeuf",
+  "l'oeuf",
+  "œuf des voix",
+  "l'œuf du dragon"
+ ],
+ "item.egg.description": "Un œuf noir traversé d'une onde sonore rouge, avec quatre lettres : O, V, O, S. À l'intérieur, tu entends tout doucement des milliers de voix.",
+ "item.egg.here": "Au milieu du nid repose un gros œuf noir.",
+ "exit.village.workshop.names": [
+  "de l'autre côté"
+ ],
+ "exit.village.workshop.here": "De l'autre côté de la place se trouve l'atelier de l'inventrice.",
+ "exit.village.forest.names": [
+  "le sentier"
+ ],
+ "exit.village.forest.here": "Un sentier s'enfonce dans la forêt.",
+ "exit.workshop.village.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.workshop.village.here": "La porte ramène dehors, au village.",
+ "exit.forest.village.names": [
+  "retour"
+ ],
+ "exit.forest.village.here": "Le sentier ramène au village.",
+ "exit.forest.lake.names": [
+  "l'eau"
+ ],
+ "exit.forest.lake.here": "Entre les arbres scintille un lac.",
+ "exit.forest.mountain.names": [
+  "en haut"
+ ],
+ "exit.forest.mountain.here": "Un sentier raide grimpe dans la montagne.",
+ "exit.lake.forest.names": [
+  "retour"
+ ],
+ "exit.lake.forest.here": "Le sentier ramène dans la forêt.",
+ "exit.mountain.forest.names": [
+  "retour",
+  "en bas"
+ ],
+ "exit.mountain.forest.here": "Le sentier redescend dans la forêt.",
+ "exit.mountain.lair.names": [
+  "dedans",
+  "à l'intérieur"
+ ],
+ "exit.mountain.lair.here": "Derrière la porte de pierre se trouve l'antre du dragon.",
+ "exit.lair.mountain.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.lair.mountain.here": "Le chemin du retour vers le flanc de la montagne.",
+ "exit.lair.home.names": [
+  "à la maison",
+  "chez moi"
+ ],
+ "exit.lair.home.here": "Le long chemin du retour vers le village.",
+ "say.forest_dark": "La forêt est noire comme de l'encre. Tu n'y entreras pas sans lumière.",
+ "say.door_locked": "La porte de pierre ne bouge pas. Ses trois serrures attendent trois clés.",
+ "say.need_egg": "Pas sans l'œuf ! Tout le village attend ses voix.",
+ "say.dragon_glare": "Quand tu tends la main vers l'œuf, l'œil du dragon s'allume en rouge. Un grondement sourd remplit la grotte. Tu retires vite ta main.",
+ "say.baker_bread": "La boulangère ne peut pas parler, mais elle sourit et montre un pain chaud sur le rebord de la fenêtre. « Prends-le », chuchote-t-elle.",
+ "say.toolbox_look": "Tu ouvres les tiroirs de la boîte à outils un par un. Dans le tout dernier, il y a une clé de verre !",
+ "say.oak_look": "Tu glisses la main dans le creux sombre du chêne. Tes doigts se referment sur quelque chose de froid – une clé, sombre comme une ombre.",
+ "say.heron_bread": "Tu tends le pain. Le héron l'avale d'un coup, secoue sa patte – et une petite clé légère tombe dans l'herbe.",
+ "say.lock_glass": "La clé de verre tourne avec un petit clic clair. Une serrure ouverte.",
+ "say.lock_feather": "La clé de plume volette jusqu'à sa serrure et tourne toute seule. Encore une serrure ouverte.",
+ "say.lock_shadow": "La clé d'ombre glisse sans bruit dans la serrure noire. Encore une serrure ouverte.",
+ "say.dragon_calm": "Tu remontes la boîte à musique. La berceuse remplit la grotte. L'œil du dragon brille en rouge, puis plus doucement. « Personne ne m'a chanté de chanson depuis mille ans », gronde-t-il. « J'ai pris les voix parce que je me sentais si seul là-haut. Prends-les. Mais reviens chanter de temps en temps. »",
+ "say.dragon_egg": "« Va », gronde le dragon, l'œil rougeoyant. « Les voix ne sont pas faites pour être gardées. Elles doivent être libres. »",
+ "say.dragon_mountain": "Du fond de la montagne gronde une voix, et une lumière rouge vacille dans le noir : « Qui va là ? Qui grimpe en douce sur ma montagne ? »",
+ "say.dragon_lair": "Un œil rouge s'ouvre dans le noir. « De la visite », gronde le dragon. « Personne ne vient jamais. Tout le monde s'enfuit. »",
+ "say.dragon_look": "« Oui, regarde-moi », gronde le dragon. « Tout le monde le fait, juste avant de s'enfuir. »",
+ "say.dragon_1": "« À moi », gronde le dragon. « Toutes les voix sont à moi. C'est la seule compagnie que j'aie. »",
+ "say.dragon_2": "L'œil du dragon brille en rouge. « J'entends ton cœur. Il bat très fort. »",
+ "say.dragon_3": "« Tu es venu voler mon œuf ? » gronde le dragon. « Tout le monde veut mon œuf. »",
+ "say.dragon_4": "Le dragon soupire, et un nuage de fumée roule sur le sol. « Si calme. C'est toujours si calme. »",
+ "say.hint_dark": "La forêt est sombre.",
+ "say.hint_lantern": "Il y a une lanterne près du puits du village.",
+ "say.hint_keys": "La porte du dragon a besoin de trois clés.",
+ "say.hint_glass": "Regarde dans la boîte à outils de l'inventrice.",
+ "say.hint_shadow": "Regarde le vieux chêne de la forêt.",
+ "say.hint_feather": "Le héron du lac a quelque chose à la patte.",
+ "say.hint_baker": "Regarde la boulangère.",
+ "say.hint_heron": "Au lac, dis : utilise le pain sur le héron.",
+ "say.hint_door": "Sur la montagne, utilise chaque clé sur la porte.",
+ "say.hint_dragon": "Le dragon a besoin d'être calmé.",
+ "say.hint_musicbox": "Il y a une boîte à musique dans l'atelier.",
+ "say.hint_lullaby": "Dans l'antre, dis : utilise la boîte à musique sur le dragon.",
+ "say.hint_egg": "Prends l'œuf.",
+ "say.hint_go": "Rentre à la maison !"
+}
