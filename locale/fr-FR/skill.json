@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-dragons-egg.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-dragons-egg",
+  "package_name": "ovos-adventure-plugin-dragons-egg",
+  "pip_spec": "ovos-adventure-plugin-dragons-egg",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "L'Œuf dans l'antre du dragon",
+  "description": "Un dragon solitaire a enfermé toutes les voix du monde dans un œuf. Trouve les trois clés, calme le dragon et ramène les voix à la maison.",
+  "examples": [
+    "joue à L'Œuf dans l'antre du dragon",
+    "prends la lanterne",
+    "regarde la boulangère",
+    "prends le pain",
+    "aide"
+  ],
+  "tags": [
+    "emkay",
+    "aventure",
+    "jeu"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-dragons-egg/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

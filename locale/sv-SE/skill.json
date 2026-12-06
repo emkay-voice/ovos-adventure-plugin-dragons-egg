@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-dragons-egg.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-dragons-egg",
+  "package_name": "ovos-adventure-plugin-dragons-egg",
+  "pip_spec": "ovos-adventure-plugin-dragons-egg",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Ägget i drakens grotta",
+  "description": "En ensam drake har stängt in alla världens röster i ett ägg. Hitta de tre nycklarna, lugna draken och ta hem rösterna.",
+  "examples": [
+    "spela Ägget i drakens grotta",
+    "ta lyktan",
+    "titta på bagaren",
+    "ta brödet",
+    "hjälp"
+  ],
+  "tags": [
+    "emkay",
+    "äventyr",
+    "spel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-dragons-egg/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

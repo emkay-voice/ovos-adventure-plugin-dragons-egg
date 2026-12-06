@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-dragons-egg.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-dragons-egg",
+  "package_name": "ovos-adventure-plugin-dragons-egg",
+  "pip_spec": "ovos-adventure-plugin-dragons-egg",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Het Ei in de Drakengrot",
+  "description": "Een eenzame draak heeft alle stemmen van de wereld opgesloten in een ei. Vind de drie sleutels, kalmeer de draak en breng de stemmen naar huis.",
+  "examples": [
+    "speel Het Ei in de Drakengrot",
+    "pak de lantaarn",
+    "bekijk de bakker",
+    "pak het brood",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "avontuur",
+    "spel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-dragons-egg/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

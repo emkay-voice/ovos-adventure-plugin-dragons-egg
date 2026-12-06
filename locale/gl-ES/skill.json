@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-dragons-egg.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-dragons-egg",
+  "package_name": "ovos-adventure-plugin-dragons-egg",
+  "pip_spec": "ovos-adventure-plugin-dragons-egg",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "O Ovo na cova do dragón",
+  "description": "Un dragón solitario pechou todas as voces do mundo dentro dun ovo. Atopa as tres chaves, calma o dragón e leva as voces para casa.",
+  "examples": [
+    "xoga a O Ovo na cova do dragón",
+    "colle o farol",
+    "mira a panadeira",
+    "colle o pan",
+    "axuda"
+  ],
+  "tags": [
+    "emkay",
+    "aventura",
+    "xogo"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-dragons-egg/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

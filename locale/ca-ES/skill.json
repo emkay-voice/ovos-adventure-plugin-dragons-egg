@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-dragons-egg.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-dragons-egg",
+  "package_name": "ovos-adventure-plugin-dragons-egg",
+  "pip_spec": "ovos-adventure-plugin-dragons-egg",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "L'Ou a la cova del drac",
+  "description": "Un drac solitari ha tancat totes les veus del món dins d'un ou. Troba les tres claus, calma el drac i porta les veus a casa.",
+  "examples": [
+    "juga a L'Ou a la cova del drac",
+    "agafa el fanal",
+    "mira la fornera",
+    "agafa el pa",
+    "ajuda"
+  ],
+  "tags": [
+    "emkay",
+    "aventura",
+    "joc"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-dragons-egg/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

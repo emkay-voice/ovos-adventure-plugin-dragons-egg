@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-dragons-egg.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-dragons-egg",
+  "package_name": "ovos-adventure-plugin-dragons-egg",
+  "pip_spec": "ovos-adventure-plugin-dragons-egg",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Das Ei in der Drachenhöhle",
+  "description": "Ein einsamer Drache hat alle Stimmen der Welt in einem Ei eingesperrt. Finde die drei Schlüssel, beruhige den Drachen und bring die Stimmen nach Hause.",
+  "examples": [
+    "spiel Das Ei in der Drachenhöhle",
+    "nimm die laterne",
+    "untersuche die bäckerin",
+    "nimm das brot",
+    "Hilfe"
+  ],
+  "tags": [
+    "emkay",
+    "abenteuer",
+    "spiel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-dragons-egg/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

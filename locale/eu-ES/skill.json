@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-dragons-egg.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-dragons-egg",
+  "package_name": "ovos-adventure-plugin-dragons-egg",
+  "pip_spec": "ovos-adventure-plugin-dragons-egg",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Arrautza herensugearen leizean",
+  "description": "Herensuge bakarti batek munduko ahots guztiak arrautza batean itxi ditu. Aurkitu hiru giltzak, lasaitu herensugea eta eraman ahotsak etxera.",
+  "examples": [
+    "jolastu Arrautza herensugearen leizean",
+    "hartu farola",
+    "begiratu okina",
+    "hartu ogia",
+    "laguntza"
+  ],
+  "tags": [
+    "emkay",
+    "abentura",
+    "jokoa"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-dragons-egg/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}
