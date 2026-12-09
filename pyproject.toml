@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-adventure-plugin-dragons-egg"
-version = "0.1.0"
+version = "0.1.1"
 description = "The Dragon's Egg: a voice adventure for ovos-skill-adventure - find the glass, feather and shadow keys, calm a lonely dragon and bring the world's voices home. Made for Emkay."
 readme = "README.md"
 license = {text = "Apache-2.0"}

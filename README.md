@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#7F1D1D' width='50' height='50' style='vertical-align:bottom'/> The Dragon's Egg
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-dragons-egg/main/icon.png' card_color='#7F1D1D' width='50' height='50' style='vertical-align:bottom'/> The Dragon's Egg
 
 **A lonely dragon has shut the world's voices inside an egg – bring them home.** A voice adventure for
 [ovos-skill-adventure](https://github.com/emkay-voice/ovos-skill-adventure), in honour of
